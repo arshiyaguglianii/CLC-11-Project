@@ -1,0 +1,974 @@
+S No.,Country,City,Company ,Contact,Google Maps,Category,Clean_category,Rating,Review,Predicted_Probability,Priority
+711,India,Chennai,Aim.Sparkz Dance Studio,9962905812,Aim.Sparkz Dance Studio,Dance School,Dance School,4.9,21,0.85,High Priority
+712,India,Chennai,The Black Hawks Academy of Dance,9962964750,The Black Hawks Academy of Dance,Dance School,Dance School,5.0,30,0.85,High Priority
+713,India,Chennai,1 2 3 4 Dance Academy,9003707047,1 2 3 4 Dance Academy,Dance School,Dance School,4.9,15,0.85,High Priority
+715,India,Chennai,Emily School Of Music,9841510868,Emily School Of Music,Music School,Music School,5.0,43,0.85,High Priority
+716,India,Chennai,7 'Octave' School of music,9884461113,7 'Octave' School of music,Music School,Music School,5.0,113,0.85,High Priority
+717,India,Chennai,G7 Music school,8610990140,G7 Music school,Music School,Music School,5.0,45,0.85,High Priority
+718,India,Chennai,D K School Of Music & Dance Academy,9940434961,D K School Of Music & Dance Academy,Music School,Music School,4.0,29,0.85,High Priority
+719,India,Chennai,Sri Vaare Music School... PLAY back Singer Course key board guitar classes,8248268116,Sri Vaare Music School... PLAY back Singer Course key board guitar classes,Music School,Music School,5.0,24,0.85,High Priority
+720,India,Chennai,Madras Guitar School,9884212323,Madras Guitar School,Music School,Music School,4.8,31,0.85,High Priority
+721,India,Chennai,Eswari school of music,9087738828,Eswari school of music,Music School,Music School,5.0,14,0.85,High Priority
+722,India,Chennai,Nevalim School of Music and Arts,9884566038,Nevalim School of Music and Arts,Music School,Music School,4.6,11,0.85,High Priority
+723,India,Chennai,Sujatha Anand's Academy of Music,9841402359,Sujatha Anand's Academy of Music,Music School,Music School,5.0,146,0.85,High Priority
+724,India,Chennai,Priyas jeeva swara raga Academy,9042080901,Priyas jeeva swara raga Academy,Music School,Music School,4.9,86,0.85,High Priority
+725,India,Chennai,Right choice school of music,9345567679,Right choice school of music,Music School,Music School,5.0,62,0.85,High Priority
+726,India,Chennai,Beetho School Of Music,9940807354,Beetho School Of Music,Music School,Music School,4.8,20,0.85,High Priority
+727,India,Chennai,Ragas Music Academy,9841599200,Ragas Music Academy,Music School,Music School,5.0,60,0.85,High Priority
+729,USA,Chicago,Chicago Driving School,17732543018,Chicago Driving School,Driving School,Driving School,4.2,65,0.85,High Priority
+730,USA,Chicago,Acapulco Driving School,17084834184,Acapulco Driving School,Driving School,Driving School,4.7,269,0.85,High Priority
+731,USA,Chicago,INNOVATION DRIVING SCHOOL,13129988803,INNOVATION DRIVING SCHOOL,Driving School,Driving School,5.0,2,0.85,High Priority
+732,USA,Chicago,Driving School Directory Chicago,13124503507,Driving School Directory Chicago,Driving School,Driving School,0.0,0,0.85,High Priority
+733,USA,Chicago,Englewood High Drivers Education,17735353865,Englewood High Drivers Education,Driving School,Driving School,2.0,1,0.85,High Priority
+740,India,Chennai,Sri Brindaa driving school,9840711434,Sri Brindaa driving school,Driving School,Driving School,4.6,457,0.85,High Priority
+741,India,Chennai,SUBHAM DRIVING SCHOOL,9940262628,SUBHAM DRIVING SCHOOL,Driving School,Driving School,4.7,771,0.85,High Priority
+742,India,Chennai,Ridhi Maruti Driving School,9962228348,Ridhi Maruti Driving School,Driving School,Driving School,4.9,436,0.85,High Priority
+743,India,Chennai,AJEETHA DRIVING SCHOOL,9380708817,AJEETHA DRIVING SCHOOL,Driving School,Driving School,4.9,386,0.85,High Priority
+744,India,Chennai,Indiran Driving School,9176549232,Indiran Driving School,Driving School,Driving School,5.0,223,0.85,High Priority
+745,India,Chennai,ROYAL DRIVING SCHOOL,9790906660,ROYAL DRIVING SCHOOL,Driving School,Driving School,4.8,831,0.85,High Priority
+746,India,Chennai,Moorthy Driving School,4428142164,Moorthy Driving School,Driving School,Driving School,4.8,178,0.85,High Priority
+747,India,Chennai,Chennai Driving Institute,9884417050,Chennai Driving Institute,Driving School,Driving School,4.5,77,0.85,High Priority
+748,India,Chennai,Vignesh Driving School,9884086400,Vignesh Driving School,Driving School,Driving School,4.9,465,0.85,High Priority
+749,India,Chennai,Sri Annamalai Driving School,9840584929,Sri Annamalai Driving School,Driving School,Driving School,5.0,177,0.85,High Priority
+750,India,Chennai,Sundaram Driving School,9840318170,Sundaram Driving School,Driving School,Driving School,4.5,484,0.85,High Priority
+751,India,Chennai,Velvizhi Driving School,9444812787,Velvizhi Driving School,Driving School,Driving School,4.8,818,0.85,High Priority
+752,India,Chennai,Jayabharath Driving School,4428278125,Jayabharath Driving School,Driving School,Driving School,4.2,141,0.85,High Priority
+753,India,Chennai,ABC driving school,7358503604,ABC driving school,Driving School,Driving School,4.8,149,0.85,High Priority
+754,India,Chennai,Chennai driving school,9841475299,Chennai driving school,Driving School,Driving School,5.0,2,0.85,High Priority
+755,India,Chennai,Royal Driving Training Institute,9941435775,Royal Driving Training Institute,Driving School,Driving School,4.9,190,0.85,High Priority
+756,India,Chennai,KARTHICK DRIVING SCHOOL,9940356584,KARTHICK DRIVING SCHOOL,Driving School,Driving School,4.7,252,0.85,High Priority
+757,India,Chennai,DOSS DRIVING SCHOOL,9094080501,DOSS DRIVING SCHOOL,Driving School,Driving School,4.9,73,0.85,High Priority
+758,India,Chennai,Valli Driving School,4442126780,Valli Driving School,Driving School,Driving School,4.0,27,0.85,High Priority
+759,USA,Chicago,Great Driving School,13126878328,Great Driving School,Driving School,Driving School,0.0,0,0.85,High Priority
+760,USA,Chicago,Diesel Truck Driving School,18475181500,Diesel Truck Driving School,Driving School,Driving School,4.0,4,0.85,High Priority
+892,India,Pune,Just Move Dance Studio,9373088043,Just Move Dance Studio,Dance School,Dance School,4.9,98,0.85,High Priority
+893,India,Pune,Zero Dance Studio Pune,9270402022,Zero Dance Studio Pune,Dance School,Dance School,4.9,76,0.85,High Priority
+894,India,Pune,Hype up art studio Dance music fitness 2nd Branch,8805277293,Hype up art studio Dance music fitness 2nd Branch,Dance School,Dance School,4.7,50,0.85,High Priority
+895,India,Pune,Nrityadhee Dance Studio,8999294252,Nrityadhee Dance Studio,Dance School,Dance School,4.9,18,0.85,High Priority
+896,India,Pune,YTA Dance Studios | Dance Academy Pune,9371016652,YTA Dance Studios | Dance Academy Pune,Dance School,Dance School,5.0,13,0.85,High Priority
+897,India,Pune,"D-Lab Studio: Best Dance Classes & Dance Studio in Pune | Zumba, Hip Hop & More",8855071990,"D-Lab Studio: Best Dance Classes & Dance Studio in Pune | Zumba, Hip Hop & More",Dance School,Dance School,5.0,22,0.85,High Priority
+898,India,Pune,Vidya's Dance Academy,7744069922,Vidya's Dance Academy,Dance School,Dance School,4.5,39,0.85,High Priority
+899,India,Pune,Aashutosh Dance Studios Suncity,7057076663,Aashutosh Dance Studios Suncity,Dance School,Dance School,5.0,54,0.85,High Priority
+900,India,Pune,Studio19 dance and fitness class,9923902237,Studio19 dance and fitness class,Dance School,Dance School,4.9,510,0.85,High Priority
+901,India,Pune,YASHRAJ DANCE STUDIO | REGULAR CLASSES | ZUMBA | YOGA | WEDDING CHOREOGRAPHY,9145793569,YASHRAJ DANCE STUDIO | REGULAR CLASSES | ZUMBA | YOGA | WEDDING CHOREOGRAPHY,Dance School,Dance School,4.9,98,0.85,High Priority
+903,India,Pune,DK DANCE STUDIO (Moshi Branch),9096023934,DK DANCE STUDIO (Moshi Branch),Dance School,Dance School,4.9,42,0.85,High Priority
+904,India,Pune,Rising Star Music Academy,8237888880,Rising Star Music Academy,Music School,Music School,4.9,143,0.85,High Priority
+905,India,Pune,SWAR BRAHMA MUSIC ACADEMY IN PUNE,8668301127,SWAR BRAHMA MUSIC ACADEMY IN PUNE,Music School,Music School,4.9,59,0.85,High Priority
+906,India,Pune,Swaranjali Academy of Music,8983521669,Swaranjali Academy of Music,Music School,Music School,5.0,118,0.85,High Priority
+907,India,Pune,Devgandhar Music Academy,8999414941,Devgandhar Music Academy,Music School,Music School,4.9,93,0.85,High Priority
+908,India,Pune,Raaga Music Classes,8788683072,Raaga Music Classes,Music School,Music School,4.9,121,0.85,High Priority
+914,India,Pune,Sur Mandir Vidyalaya,9822133833,Sur Mandir Vidyalaya,Music School,Music School,4.6,41,0.85,High Priority
+915,India,Pune,GD Music Guitar Classes@Sinhagad road,9970847961,GD Music Guitar Classes@Sinhagad road,Music School,Music School,5.0,61,0.85,High Priority
+916,India,Pune,Sant.Dnyaneshwar Sangeet Vidyalaya Wagholi,9881776739,Sant.Dnyaneshwar Sangeet Vidyalaya Wagholi,Music School,Music School,5.0,35,0.85,High Priority
+917,India,Pune,Mayalu sur sadhna,9922341724,Mayalu sur sadhna,Music School,Music School,5.0,31,0.85,High Priority
+918,India,Pune,Dhrupad Hindustani Classical Music Classes,9082924268,Dhrupad Hindustani Classical Music Classes,Music School,Music School,4.6,19,0.85,High Priority
+919,India,Pune,Express Music Academy,8010445538,Express Music Academy,Music School,Music School,4.8,31,0.85,High Priority
+920,India,Pune,PROGRESS MUSIC EVENT DANCE ACADEMY,7387357077,PROGRESS MUSIC EVENT DANCE ACADEMY,Music School,Music School,4.6,23,0.85,High Priority
+921,India,Pune,Joshi's NaadBramha Hindustani Classical Music Classes (Vocal),9096715131,Joshi's NaadBramha Hindustani Classical Music Classes (Vocal),Music School,Music School,5.0,26,0.85,High Priority
+922,India,Pune,Mint Music,9921240483,Mint Music,Music School,Music School,4.9,71,0.85,High Priority
+923,India,Pune,TRIBUTE MUSIC ACADEMY,7249844899,TRIBUTE MUSIC ACADEMY,Music School,Music School,5.0,20,0.85,High Priority
+924,India,Pune,Ganorkar's Music Academy,9404514988,Ganorkar's Music Academy,Music School,Music School,5.0,21,0.85,High Priority
+925,India,Pune,Ravi's Music Academy and Recording studio| Best Music Academy in hinjewadi phase 3,7724988491,Ravi's Music Academy and Recording studio| Best Music Academy in hinjewadi phase 3| Best Recording Studio in Phase 3,Music School,Music School,4.9,67,0.85,High Priority
+926,India,Pune,Sanika music academy,8788030387,Sanika music academy,Music School,Music School,5.0,18,0.85,High Priority
+954,India,Pune,Shivraj Motor Driving School,9764854445,Shivraj Motor Driving School,Driving School,Driving School,4.9,1373,0.85,High Priority
+955,India,Pune,Jagdish Motor Driving School Narhe,9604404142,Jagdish Motor Driving School Narhe,Driving School,Driving School,4.9,1545,0.85,High Priority
+956,India,Pune,AVATADE MOTOR DRIVING SCHOOL,8484846783,AVATADE MOTOR DRIVING SCHOOL,Driving School,Driving School,5.0,805,0.85,High Priority
+957,India,Pune,Classic Motor Training School,9371161601,Classic Motor Training School,Driving School,Driving School,4.5,311,0.85,High Priority
+958,India,Pune,MODERN MOTOR TRAINING SCHOOL,9960555503,MODERN MOTOR TRAINING SCHOOL,Driving School,Driving School,4.9,141,0.85,High Priority
+959,India,Pune,Driving School Private Instructor in Pune,7028114535,Driving School Private Instructor in Pune,Driving School,Driving School,4.9,139,0.85,High Priority
+960,India,Pune,Shivba Raje Motor Driving School,7773978484,Shivba Raje Motor Driving School,Driving School,Driving School,4.9,273,0.85,High Priority
+961,India,Pune,Rajnil Motor Training School,9890646382,Rajnil Motor Training School,Driving School,Driving School,4.5,138,0.85,High Priority
+962,India,Pune,Dhanashree Motor Driving School Pune,7218775932,Dhanashree Motor Driving School Pune,Driving School,Driving School,4.9,691,0.85,High Priority
+963,India,Pune,Engineer's Motor Driving School,9175632327,Engineer's Motor Driving School,Driving School,Driving School,4.6,160,0.85,High Priority
+964,India,Pune,Kale Motor School,9822569078,Kale Motor School,Driving School,Driving School,4.8,240,0.85,High Priority
+965,India,Pune,SIDDHIVINAYAK MOTOR DRIVING SCHOOL,8999062928,SIDDHIVINAYAK MOTOR DRIVING SCHOOL,Driving School,Driving School,4.9,196,0.85,High Priority
+966,India,Pune,New Shivneri Motor Driving School,8983055109,New Shivneri Motor Driving School,Driving School,Driving School,4.8,99,0.85,High Priority
+967,India,Pune,Baheti Motor Driving School,9890085383,Baheti Motor Driving School,Driving School,Driving School,4.8,40,0.85,High Priority
+968,India,Pune,Shivraj motor driving school,7808404142,Shivraj motor driving school,Driving School,Driving School,4.9,309,0.85,High Priority
+973,USA,Houston,Teen and Adult Driving School,18323799783,Teen and Adult Driving School,Driving School,Driving School,5.0,2,0.85,High Priority
+610,USA,Chicago,Bossy dance studio,16063886410,Bossy dance studio,Dance School,Dance School,0.0,0,0.843,High Priority
+611,USA,Chicago,Acting Services,17083731646,Acting Services,Dance School,Dance School,0.0,0,0.843,High Priority
+1,India,Mumbai,Pavithrans Om Sai Sandwich Centre,9821454080,https://maps.app.goo.gl/KmeYcpdeuLrgJPmEA,Restaurant,Restaurant,4.3,71,0.55,Low Priority
+2,India,Mumbai,Bhagat Tarachand Ghatkopar,9859869494,https://maps.app.goo.gl/rTHbkUJ3ScA7EdnY8,Restaurant,Restaurant,4.0,1402,0.55,Low Priority
+3,India,Mumbai,Maajaamaa Cafe,9004416614,https://maps.app.goo.gl/XhXPoxpYJncR1W6G7,Cafe,Restaurant,4.7,238,0.55,Low Priority
+4,India,Mumbai,INDIAN TOUCH,7208495292,https://maps.app.goo.gl/NeJ8JNp2LjxVNNse9,Restaurant,Restaurant,4.2,483,0.55,Low Priority
+5,India,Mumbai,Hotel Popular,2225013793,https://maps.app.goo.gl/eiRY1eoBTAG2xMEs7,Restaurant,Restaurant,4.2,1960,0.55,Low Priority
+6,India,Mumbai,Dhanshree Chinese Center,9820879799,https://maps.app.goo.gl/THK4pp7zQsMQYLxs6,Restaurant,Restaurant,4.2,11,0.55,Low Priority
+7,India,Mumbai,Ayyappan pure veg Ghatkopar,9137847771,https://maps.app.goo.gl/rX3LRsXiWiB7tdiz7,Restaurant,Restaurant,4.4,280,0.55,Low Priority
+8,India,Mumbai,"The Dakshin Cafe, Ghatkopar",9702151109,https://maps.app.goo.gl/YFi73yisrE4RzAzA6,Cafe,Restaurant,4.8,31,0.55,Low Priority
+9,India,Mumbai,Sai Leela hotels,7208996559,https://maps.app.goo.gl/92WkdtMXgzM37Wca8,Restaurant,Restaurant,4.0,1673,0.55,Low Priority
+10,India,Mumbai,Hotel shree balaji,9892882649,https://maps.app.goo.gl/MLgAgivyvE6KLon19,Restaurant,Restaurant,3.1,10,0.55,Low Priority
+11,India,Mumbai,Peppery cafe,8450998214,https://maps.app.goo.gl/BA3pCyHJp25sooZ4A,Cafe,Restaurant,4.4,222,0.55,Low Priority
+12,India,Mumbai,Udupi’s Cafe Ghatkopar east,7738815772,https://maps.app.goo.gl/XzqMyvbaXG2behrS6,Cafe,Restaurant,4.6,345,0.55,Low Priority
+13,India,Mumbai,Shri Manik Vadapav,9699036931,https://maps.app.goo.gl/tSo5FfRpx78ZxRZR7,Restaurant,Restaurant,4.1,26,0.55,Low Priority
+14,India,Mumbai,MH99 Burgers Ghatkopar,8369917465,https://maps.app.goo.gl/1NBEKTtD1igHHUcr9,Restaurant,Restaurant,4.6,134,0.55,Low Priority
+15,India,Mumbai,Trio Spice Restaurant (Roof Top),8976072766,https://maps.app.goo.gl/SBUDueFjifxoCTeq7,Restaurant,Restaurant,4.3,897,0.55,Low Priority
+16,India,Mumbai,BALAJI CORNER,8252245391,https://maps.app.goo.gl/C1F35BTn44rzeGHeA,Restaurant,Restaurant,4.2,5,0.55,Low Priority
+17,India,Mumbai,Sai Sagar Pure Veg,9833696496,https://maps.app.goo.gl/GtWNSJiB31G8jHsZ6,Restaurant,Restaurant,4.2,6,0.55,Low Priority
+18,India,Mumbai,Swad gharcha the teast of konkan,9167730906,https://maps.app.goo.gl/4oLd4WJuPUrG9hLr7,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+19,India,Mumbai,The Tea Bar,9833359623,https://maps.app.goo.gl/FJ69XXGLdfGLHeP58,Cafe,Restaurant,5.0,12,0.55,Low Priority
+20,India,Mumbai,MAHARASHTRA FARSAN Namfull Namlast,9136689107,https://maps.app.goo.gl/aGb6RjSQedLrkf9C6,Restaurant,Restaurant,5.0,5,0.55,Low Priority
+21,India,Mumbai,Shri Manik Food Express ( Family restaurant ),9122119995,https://maps.app.goo.gl/UmC28oGP3du6KKP79,Restaurant,Restaurant,4.8,2253,0.55,Low Priority
+22,India,Mumbai,BHAKRI GHAR,9819691918,https://maps.app.goo.gl/9vYDALYqnqjguaG37,Restaurant,Restaurant,4.9,64,0.55,Low Priority
+23,India,Mumbai,ANKITA PARTE PANI PURI STALL,8424990410,https://maps.app.goo.gl/DfQoe3MDuu6jpw7m9,Restaurant,Restaurant,4.9,8,0.55,Low Priority
+24,India,Mumbai,Momos Corner,9321887891,https://maps.app.goo.gl/Va58WwsUPrkZhaAA9,Restaurant,Restaurant,1.0,1,0.55,Low Priority
+25,India,Mumbai,Pawni Vadapav,9987667221,https://maps.app.goo.gl/kxb5QC6Zg8Nupkoj8,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+26,USA,Los Angeles,Cozy Cafe,13103161414,https://maps.app.goo.gl/RvdWD2U7eE4F3UB69,Cafe,Restaurant,4.9,551,0.55,Low Priority
+27,USA,Los Angeles,Chroma Kava Bar,13109218435,https://maps.app.goo.gl/RszUHN5mTwDfpqUN9,Cafe,Restaurant,4.7,20,0.55,Low Priority
+28,USA,Los Angeles,Chipotle Mexican Grill,13103741612,https://maps.app.goo.gl/Ti635fsKrjzu9v6C9,Restaurant,Restaurant,4.0,583,0.55,Low Priority
+29,USA,Los Angeles,Jersey's Bar & Grill,13103742424,https://maps.app.goo.gl/XoSThK6SPB9JFzGh6,Restaurant,Restaurant,4.5,118,0.55,Low Priority
+30,USA,Los Angeles,Ameci Pizza & Pasta,13103742245,https://maps.app.goo.gl/JjzXwY7bJKFEFoyRA,Restaurant,Restaurant,4.2,257,0.55,Low Priority
+31,India,Mumbai,Hodi seafood restaurant,9892404019,https://maps.app.goo.gl/oLDE3LyztQqL1QmKA,Restaurant,Restaurant,3.4,132,0.55,Low Priority
+32,India,Mumbai,Swami's Kitchen,9082008254,https://maps.app.goo.gl/poAU4NMSRNKG5pVe8,Restaurant,Restaurant,5.0,9,0.55,Low Priority
+33,India,Mumbai,Vegify Cafe,8879793533,https://maps.app.goo.gl/F3RL1YkDcaEgdwQz7,Restaurant,Restaurant,4.9,176,0.55,Low Priority
+34,India,Mumbai,CHANDRESH BIND,7208120113,https://maps.app.goo.gl/4FpZLp5CZn2XHZir9,Restaurant,Restaurant,4.9,17,0.55,Low Priority
+35,India,Mumbai,Sai Vishal Vada Pav,9323518589,https://maps.app.goo.gl/12a95s3t5kvRQ2ea9,Restaurant,Restaurant,4.8,4,0.55,Low Priority
+36,India,Mumbai,Amma's kitchen,8976748844,https://maps.app.goo.gl/ctirmG9tmwHJHjhG6,Restaurant,Restaurant,5.0,9,0.55,Low Priority
+37,India,Mumbai,Shegaon Kachori Snacks Center,9903863226,https://maps.app.goo.gl/4Eu3cnGGXV9UMteJA,Restaurant,Restaurant,5.0,3,0.55,Low Priority
+38,India,Mumbai,GAREEB NAWAZ CATERERS,8104225682,https://maps.app.goo.gl/WMTotKU9ogYaqRxw9,Restaurant,Restaurant,5.0,7,0.55,Low Priority
+39,India,Mumbai,ANKUSH 3 BAR CUM RESTAURANT,8420979496,https://maps.app.goo.gl/VodHZu5VDQaF75VUA,Restaurant,Restaurant,5.0,2,0.55,Low Priority
+40,India,Mumbai,Moon paradise,8369902625,https://maps.app.goo.gl/k7PcsVz6MHg9ReMF8,Hotel,Hotel,4.5,14,0.55,Low Priority
+41,India,Mumbai,Stella Aunty's Dhaba,9867025298,https://maps.app.goo.gl/jZZZ1nG727Pn1Nps9,Restaurant,Restaurant,4.4,399,0.55,Low Priority
+42,India,Mumbai,Ganesh Dhaba,9890701706,https://maps.app.goo.gl/1dAVtX9mm1qfAp2j9,Restaurant,Restaurant,4.4,14,0.55,Low Priority
+43,India,Mumbai,Peace Haven,9870111666,https://maps.app.goo.gl/DeqkQu3Vf69HuNFRA,Restaurant,Restaurant,4.5,160,0.55,Low Priority
+44,India,Mumbai,Baywatch Shack,9867285450,https://maps.app.goo.gl/teGGbwGNpTuLi68DA,Hotel,Hotel,4.2,35,0.55,Low Priority
+45,India,Mumbai,Asha's Stall,9819778809,https://maps.app.goo.gl/K1V1kvLNdZYbqREH8,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+46,India,Mumbai,DIAGO SHACKS,9082719855,https://maps.app.goo.gl/AruVEMU3wqgaJxgAA,Hotel,Hotel,4.1,49,0.55,Low Priority
+47,India,Mumbai,Just Inn Waves,7304774651,https://maps.app.goo.gl/ndkkwRMPteLr3kRK9,Hotel,Hotel,4.6,41,0.55,Low Priority
+48,India,Mumbai,Shannon Wadi,9136622218,https://maps.app.goo.gl/xAvASP56B2PmnyGu9,Hotel,Hotel,4.3,76,0.55,Low Priority
+49,India,Mumbai,Rua Beach Cafe,7738084845,https://maps.app.goo.gl/K5NpHbe5amRoCuYA7,Restaurant,Restaurant,4.2,936,0.55,Low Priority
+50,India,Mumbai,Vakil,9580441048,https://maps.app.goo.gl/hnzMctHen1ZQEXok7,Restaurant,Restaurant,4.0,1,0.55,Low Priority
+51,India,Mumbai,The Haven,8108273387,https://maps.app.goo.gl/CWmmVWzvC8uLstmA9,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+52,India,Mumbai,Sea Gate Hotel,2228451818,https://maps.app.goo.gl/Yn5J2oKRtsfvhKUt9,Restaurant,Restaurant,3.8,483,0.55,Low Priority
+53,India,Mumbai,Snack At (The Village Cafe),7700030258,https://maps.app.goo.gl/oywSSoCRzsmQMXim7,Restaurant,Restaurant,4.6,84,0.55,Low Priority
+54,India,Mumbai,Ashwini Hotel,9136378148,https://maps.app.goo.gl/NX42G8cBidj1kW4d7,Restaurant,Restaurant,3.8,97,0.55,Low Priority
+55,USA,Los Angeles,Rons Indian food,17042184669,https://maps.app.goo.gl/h6dHhmdeg819ZNBF6,Restaurant,Restaurant,4.6,41,0.55,Low Priority
+56,USA,Los Angeles,Pho Chala,18189144880,https://maps.app.goo.gl/aUaprgKw1EEBXPZ8A,Restaurant,Restaurant,4.8,75,0.55,Low Priority
+57,USA,Los Angeles,Canoga Mobile Estates,18183413600,https://maps.app.goo.gl/fLi64LnkAranFHHv9,Hotel,Hotel,4.3,27,0.55,Low Priority
+58,USA,Los Angeles,In-N-Out Burger,18007861000,https://maps.app.goo.gl/9gY4yuND6t1JJ1FZ7,Restaurant,Restaurant,4.7,2372,0.55,Low Priority
+59,USA,Los Angeles,TGI Fridays,18188312324,https://maps.app.goo.gl/haWs2MKRDA6V2uUSA,Restaurant,Restaurant,4.4,3593,0.55,Low Priority
+60,India,Mumbai,THE PUNJABI'S KITCHEN & BAR,9819608346,https://maps.app.goo.gl/5Qtgv8KBx5D8Eyn48,Restaurant,Restaurant,4.4,5900,0.55,Low Priority
+61,India,Mumbai,Punjabi Tadka,9137433378,https://maps.app.goo.gl/phGwe9zMQxNEiC468,Restaurant,Restaurant,4.2,20,0.55,Low Priority
+62,India,Mumbai,Tandoori Flames,7400029943,https://maps.app.goo.gl/19RAhqY7q2TSQdik8,Restaurant,Restaurant,4.0,73,0.55,Low Priority
+63,India,Mumbai,Paa-G,8655223412,https://maps.app.goo.gl/zxC55bmAReTntTkF8,Restaurant,Restaurant,3.7,729,0.55,Low Priority
+64,India,Mumbai,Hotel Ruchi Pure Veg,7700931199,https://maps.app.goo.gl/qPtRC46X6w8ub4779,Restaurant,Restaurant,4.0,166,0.55,Low Priority
+65,India,Mumbai,HOTEL SONALI,9769435957,https://maps.app.goo.gl/hqvkEjhJCwNtoYSQ6,Restaurant,Restaurant,4.4,18,0.55,Low Priority
+66,India,Mumbai,Anna Punjabi,7039021111,https://maps.app.goo.gl/k2JkAna9JuCJ2rt97,Restaurant,Restaurant,3.9,2790,0.55,Low Priority
+67,India,Mumbai,Konkan Chilly,9136220356,https://maps.app.goo.gl/GgEdfff6BxUMEifm9,Restaurant,Restaurant,4.0,137,0.55,Low Priority
+68,India,Mumbai,Fiittr Plattr,9930020600,https://maps.app.goo.gl/yyymmvqsQ9mG6v4n7,Restaurant,Restaurant,5.0,5,0.55,Low Priority
+69,India,Mumbai,Ahilya Lunch Home,9870355765,https://maps.app.goo.gl/111ehRLByeMSsNyC8,Hotel,Hotel,3.0,1,0.55,Low Priority
+70,India,Mumbai,Sangam Bar and Kitchen,8431047305,https://maps.app.goo.gl/B6jS4dzrZu5N7U4b9,Restaurant,Restaurant,4.3,35,0.55,Low Priority
+71,India,Mumbai,THE BHAKRI HOUSE,8446022511,https://maps.app.goo.gl/Z78TMJgkQieewzex5,Restaurant,Restaurant,5.0,98,0.55,Low Priority
+72,India,Mumbai,Aero Punjab Bar & Restaurant,8850614004,https://maps.app.goo.gl/W9tuaXpPzmvYuDZ86,Restaurant,Restaurant,3.8,338,0.55,Low Priority
+73,India,Mumbai,Hare rama hare Krishna veg restaurant,9819604267,https://maps.app.goo.gl/YjBkQRRQiEgNgPsk8,Restaurant,Restaurant,4.2,4581,0.55,Low Priority
+74,India,Mumbai,Meals ' n Memories Are made here...,7977506868,https://maps.app.goo.gl/AByzvDbyPGdb8rrt8,Restaurant,Restaurant,4.7,27,0.55,Low Priority
+75,India,Mumbai,Swad Amrutulya- Yellow River Chinese cuisine,8291165006,https://maps.app.goo.gl/zAe5zwQitZANjrmL9,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+76,India,Mumbai,Swad Amrutulya,8879216619,https://maps.app.goo.gl/Tzug7SXP16u7yTEXA,Restaurant,Restaurant,5.0,2,0.55,Low Priority
+77,India,Mumbai,Rendezvous,2266491234,https://maps.app.goo.gl/2SP37v1JfbFki265A,Restaurant,Restaurant,4.4,139,0.55,Low Priority
+78,India,Mumbai,Foodiestaan,7977417404,https://maps.app.goo.gl/gnc2qLP4NFfZLrBv9,Restaurant,Restaurant,5.0,5,0.55,Low Priority
+79,India,Mumbai,Dosti Kitchen Andheri,8928381336,https://maps.app.goo.gl/SXCaVAHdRkaS4vGcA,Restaurant,Restaurant,4.9,86,0.55,Low Priority
+80,India,Mumbai,Singh Fish and Kebab's Corner,9322008846,https://maps.app.goo.gl/ssDnf6VuCimZnQXEA,Restaurant,Restaurant,4.0,472,0.55,Low Priority
+81,India,Mumbai,Amma's Restaurant and bar,8439078439,https://maps.app.goo.gl/CAPXQMNZcnuNtYB28,Restaurant,Restaurant,4.3,446,0.55,Low Priority
+82,India,Mumbai,Maharaja Restaurant & Bar,9821377822,https://maps.app.goo.gl/rqaF8gV1g1xfZkx29,Restaurant,Restaurant,4.1,208,0.55,Low Priority
+83,India,Mumbai,Lataz vada pav,8369464630,https://maps.app.goo.gl/ptJ8v14c6Ci8fPAJ9,Cafe,Restaurant,4.6,574,0.55,Low Priority
+84,USA,Los Angeles,Nico's burgers,18188147416,https://maps.app.goo.gl/hb9J7oBNdXZwcNXW9,Restaurant,Restaurant,4.7,199,0.55,Low Priority
+85,USA,Los Angeles,Corner Burger,14242690364,https://maps.app.goo.gl/8PgeA5vNTrwgvmdn7,Restaurant,Restaurant,4.6,683,0.55,Low Priority
+86,USA,Los Angeles,Maria’s Mexican Restaurant,14244566070,https://maps.app.goo.gl/Sqigx77pzrRtY2k19,Restaurant,Restaurant,4.9,16,0.55,Low Priority
+87,USA,Los Angeles,#1 Buffet,13106444007,https://maps.app.goo.gl/7zNyRtZwsJ7v9Lcy5,Restaurant,Restaurant,4.1,190,0.55,Low Priority
+88,USA,Los Angeles,Wendy's,13106796009,https://maps.app.goo.gl/bofKLgeNHRQ8TPs96,Restaurant,Restaurant,3.9,1471,0.55,Low Priority
+89,India,Mumbai,Kake Da Hotel,9987995120,https://maps.app.goo.gl/PMRqNb6pjFm5ujta8,Restaurant,Restaurant,4.6,1879,0.55,Low Priority
+90,India,Mumbai,JIMIS BURGER ® - Malad,8879485752,https://maps.app.goo.gl/rxFWc2TNVvt1xRk6A,Restaurant,Restaurant,4.4,9735,0.55,Low Priority
+91,India,Mumbai,Eggcellent Eggs,9930971638,https://maps.app.goo.gl/rwTsbxWMxs2BsANo8,Restaurant,Restaurant,2.5,2,0.55,Low Priority
+92,India,Mumbai,Bhavani Palace,7039996000,https://maps.app.goo.gl/MfRGcGepVYanzgJi9,Restaurant,Restaurant,4.0,479,0.55,Low Priority
+93,India,Mumbai,Kiran Fastfood Corner KFC1986,9321474842,https://maps.app.goo.gl/PSMSsgsXzGYQUMXZA,Restaurant,Restaurant,5.0,3,0.55,Low Priority
+94,India,Mumbai,Zaffran,8850545929,https://maps.app.goo.gl/AQP7bQU94x6gEeVm7,Restaurant,Restaurant,3.8,303,0.55,Low Priority
+95,India,Mumbai,Flavours of China,2228806971,https://maps.app.goo.gl/xZPnpHXtpwv9KuTv5,Restaurant,Restaurant,3.5,345,0.55,Low Priority
+96,India,Mumbai,Joey's Pizza,8655051236,https://maps.app.goo.gl/gSTmJT9RMuFze5r37,Restaurant,Restaurant,4.4,23070,0.55,Low Priority
+97,India,Mumbai,Zaika,9769827279,https://maps.app.goo.gl/ymXTbHRXSeGyZBwV8,Restaurant,Restaurant,4.5,2,0.55,Low Priority
+98,India,Mumbai,Good Times Resto Lounge,8169006393,https://maps.app.goo.gl/Ht5T1k8z6fwLYk7N9,Restaurant,Restaurant,4.2,297,0.55,Low Priority
+99,India,Mumbai,Waterfront Cafe,9967570546,https://maps.app.goo.gl/YgQmxWhTnufJbFvN8,Restaurant,Restaurant,4.0,292,0.55,Low Priority
+100,India,Mumbai,SHAWARMA STATION,9167323123,https://maps.app.goo.gl/RUBw63VG8n8nhAA48,Restaurant,Restaurant,4.7,39,0.55,Low Priority
+101,India,Mumbai,kuk du cook,8097331236,https://maps.app.goo.gl/h2pZsWVojoYcwSLn6,Restaurant,Restaurant,5.0,13,0.55,Low Priority
+102,India,Mumbai,Red Turtle,8828014203,https://maps.app.goo.gl/NFXeqZnJEdqGQnvA6,Restaurant,Restaurant,3.3,105,0.55,Low Priority
+103,India,Mumbai,Borivali Biryani Centre,7304172408,https://maps.app.goo.gl/u9bV2ztsbYYRTtsq5,Restaurant,Restaurant,3.6,121,0.55,Low Priority
+104,India,Mumbai,STIR FRY GRILL,7715882429,https://maps.app.goo.gl/bG5NY5rkBk2GrsGq7,Restaurant,Restaurant,4.3,2683,0.55,Low Priority
+105,India,Mumbai,Surmai Coastal Cuisine,9324055951,https://maps.app.goo.gl/RhrKMMaRifwDEWXY8,Restaurant,Restaurant,4.0,683,0.55,Low Priority
+106,India,Mumbai,Sadguru Krupa,9930877685,https://maps.app.goo.gl/4Mx5vxjTyuiWJpzT7,Restaurant,Restaurant,4.5,122,0.55,Low Priority
+107,India,Mumbai,Madras parota,7045794545,https://maps.app.goo.gl/vA8CWaFPHeVqRhNb9,Restaurant,Restaurant,4.8,398,0.55,Low Priority
+108,India,Mumbai,Shawarmaji,9137972120,https://maps.app.goo.gl/8ZuuJ8jCcskRQwdx5,Restaurant,Restaurant,4.2,497,0.55,Low Priority
+109,India,Mumbai,Tango Fast Food And Juice Center,9221414317,https://maps.app.goo.gl/9cgw2crS559RQZPP9,Restaurant,Restaurant,4.1,622,0.55,Low Priority
+110,India,Mumbai,Amma's Restaurant,9987942535,https://maps.app.goo.gl/nm1kV22voUoeLfgU6,Restaurant,Restaurant,3.8,513,0.55,Low Priority
+111,USA,Los Angeles,Boulevard Burgers,18187036005,https://maps.app.goo.gl/NTKVTUdYJVURzZeRA,Restaurant,Restaurant,4.5,405,0.55,Low Priority
+112,USA,Los Angeles,Mazar Mediterranean Restaurant / lounge,18189929920,https://maps.app.goo.gl/Mw6fwUu2PiaexN7D7,Restaurant,Restaurant,4.3,380,0.55,Low Priority
+113,USA,Los Angeles,Little Brother's Sushi,18186108350,https://maps.app.goo.gl/otULkKL6EQRuxbs8A,Restaurant,Restaurant,4.6,204,0.55,Low Priority
+114,USA,Los Angeles,Denny's Restaurant,18188846952,https://maps.app.goo.gl/mGepSyWrWoS468D96,Restaurant,Restaurant,4.2,2195,0.55,Low Priority
+115,USA,Los Angeles,P.F. Chang's,18183400491,https://maps.app.goo.gl/Lev3RofvV1n9VRp1A,Restaurant,Restaurant,4.3,1779,0.55,Low Priority
+116,India,Mumbai,PRATAP'S THE DHABA,9029072323,https://maps.app.goo.gl/vn4yhgt5TPkG3Ybq8,Restaurant,Restaurant,4.1,6251,0.55,Low Priority
+117,India,Mumbai,Garnet Plates & Pours Andheri,8291945193,https://maps.app.goo.gl/CVcsThYqGRWbavBx6,Restaurant,Restaurant,4.1,5820,0.55,Low Priority
+118,India,Mumbai,Maha Laxmi Pav Bhaji Chinese Center,8692039110,https://maps.app.goo.gl/3v2fQkDhqoXEEKjo8,Restaurant,Restaurant,3.0,2,0.55,Low Priority
+119,India,Mumbai,Satkar Rice Plate House,7393901666,https://maps.app.goo.gl/TugZsxZ7KqVMMiNVA,Restaurant,Restaurant,4.7,258,0.55,Low Priority
+120,India,Mumbai,Ottoman Cafe,9653125095,https://maps.app.goo.gl/wZ2Q3TRAx9cWVRT37,Restaurant,Restaurant,4.1,2119,0.55,Low Priority
+121,India,Mumbai,TRIBE Bistro & Brew,7208443412,https://maps.app.goo.gl/VpGYz1HoEui7qYkQ8,Cafe,Restaurant,4.3,7,0.55,Low Priority
+122,India,Mumbai,The Chef's Wife Restaurant,7039557771,https://maps.app.goo.gl/Zte7jcrLZec9sFmi8,Restaurant,Restaurant,4.3,545,0.55,Low Priority
+123,India,Mumbai,TILL NEXT TIME,7977053504,https://maps.app.goo.gl/ConoztU19HW2JX457,Restaurant,Restaurant,4.4,200,0.55,Low Priority
+124,India,Mumbai,The Nines,9076133999,https://maps.app.goo.gl/wd878u5xgsdhPFaHA,Restaurant,Restaurant,4.3,2395,0.55,Low Priority
+125,India,Mumbai,REFRESH POINT,8789221001,https://maps.app.goo.gl/9cEQViWQ7MJH2k9SA,Restaurant,Restaurant,5.0,5,0.55,Low Priority
+126,India,Mumbai,Rehmat Ali Food Shop Najabul,7518726891,https://maps.app.goo.gl/UjHvkcKyMNgfsJ4YA,Restaurant,Restaurant,4.5,2,0.55,Low Priority
+127,India,Mumbai,Mahadev Family Restaurant,9819214120,https://maps.app.goo.gl/ivcpkG1u1dfzpfi4A,Restaurant,Restaurant,4.4,14,0.55,Low Priority
+128,India,Mumbai,Shankari Restaurant & Bar,2226250807,https://maps.app.goo.gl/25JCv1EYUtTejDjz6,Restaurant,Restaurant,3.9,1166,0.55,Low Priority
+129,India,Mumbai,The Juicy Bites,9272053821,https://maps.app.goo.gl/3sk1px8XhWENSmpc8,Restaurant,Restaurant,5.0,31,0.55,Low Priority
+130,India,Mumbai,The Stomach,9152815056,https://maps.app.goo.gl/1nh5W2gFxj1meFa28,Restaurant,Restaurant,4.1,136,0.55,Low Priority
+131,India,Mumbai,Goa Bhavan,9152767228,https://maps.app.goo.gl/fVk7WjkdZRkHCQFu8,Restaurant,Restaurant,4.2,361,0.55,Low Priority
+132,India,Mumbai,Little Bite Fast Food Charai,8719961996,https://maps.app.goo.gl/nJLfKdM4JF1JQKU4A,Restaurant,Restaurant,4.1,707,0.55,Low Priority
+133,India,Mumbai,Chinese khazana - Every Bite is Special!,8691802102,https://maps.app.goo.gl/keYBvBhdeHQNGY5P8,Restaurant,Restaurant,4.8,42,0.55,Low Priority
+134,India,Mumbai,Prashant Bar & Restaurant,9920160791,https://maps.app.goo.gl/WXHyL97XFsigAAPk6,Restaurant,Restaurant,4.1,1178,0.55,Low Priority
+135,India,Mumbai,Dainik Chinese Corner,9221842101,https://maps.app.goo.gl/nQW4E3APUeYW3Gqk9,Restaurant,Restaurant,3.8,676,0.55,Low Priority
+136,India,Mumbai,Dainik Malvani,8691842101,https://maps.app.goo.gl/CUGKCgA1G7tJkko26,Restaurant,Restaurant,4.0,188,0.55,Low Priority
+137,India,Mumbai,Mom'sMagic Kitchen,9769192974,https://maps.app.goo.gl/1k6YRjsDEmLfVjWM6,Restaurant,Restaurant,1.0,2,0.55,Low Priority
+138,India,Mumbai,Ballaleshwar Chinese Centre,9222092003,https://maps.app.goo.gl/dwYyU4Cr6TJvqyXaA,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+139,India,Mumbai,Tandoor Point,7506551210,https://maps.app.goo.gl/2YC9B3i2mj5PhpC99,Restaurant,Restaurant,4.2,427,0.55,Low Priority
+140,India,Mumbai,Satkar Family Restaurant & Bar,2225331726,https://maps.app.goo.gl/RY9zJB8dnVq1A7986,Restaurant,Restaurant,4.2,1865,0.55,Low Priority
+141,USA,Los Angeles,heytea (Beverly Hills),13107347362,https://maps.app.goo.gl/wEUffA1QtEogzhf29,Cafe,Restaurant,3.8,234,0.55,Low Priority
+142,USA,Los Angeles,Avva Coffee Beverly Hills,13107347824,https://maps.app.goo.gl/FoCYA2ttUVewNqLB7,Cafe,Restaurant,4.3,263,0.55,Low Priority
+143,USA,Los Angeles,Caffe Dell'arte,13102716842,https://maps.app.goo.gl/sbt1GU5yuN6v46ie7,Cafe,Restaurant,4.7,60,0.55,Low Priority
+144,USA,Los Angeles,LA CHILANGA chilaquiles y mas food truck,13104323127,https://maps.app.goo.gl/7aFUDZDaRVaJTjAB9,Restaurant,Restaurant,4.8,21,0.55,Low Priority
+145,USA,Los Angeles,Daniel's Lunch Truck,13237423770,https://maps.app.goo.gl/odyVhHKY2EP1BAwr5,Restaurant,Restaurant,4.6,89,0.55,Low Priority
+146,India,Hyderabad,Mana Samskruthi Pure Veg Restaurant Shankarpally,7888755564,https://maps.app.goo.gl/J8LQvobxGfMoxwNF9,Restaurant,Restaurant,4.7,2202,0.55,Low Priority
+147,India,Hyderabad,Zaatar & Wok,7207719297,https://maps.app.goo.gl/shgnirqY5MQpooJ5A,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+148,India,Hyderabad,Katha Coffee & Bakehouse | Banjara Hills,6303572811,https://maps.app.goo.gl/BSKya5qkP5tPWwwW8,Cafe,Restaurant,4.2,1461,0.55,Low Priority
+149,India,Hyderabad,Shawarma den.,6305766818,https://maps.app.goo.gl/GvcX2pw8wmRdi3q97,Restaurant,Restaurant,4.0,77,0.55,Low Priority
+150,India,Hyderabad,Hill side Restaurant,7075575415,https://maps.app.goo.gl/KWLk89W8RFCXxGtr8,Restaurant,Restaurant,4.7,103,0.55,Low Priority
+151,India,Hyderabad,AROMAS & SECRET SALTS,9854444555,https://maps.app.goo.gl/6b5huC3fRM4ompWj9,Restaurant,Restaurant,5.0,5,0.55,Low Priority
+152,India,Hyderabad,ABS WATER WORLD,9014573460,https://maps.app.goo.gl/aNtCQENJTmRQbrzHA,Restaurant,Restaurant,3.9,11,0.55,Low Priority
+153,India,Hyderabad,Uff Uff Mirchi Bajji Point,9866544805,https://maps.app.goo.gl/tLxGZ4UVVmkKwjYz9,Restaurant,Restaurant,4.5,105,0.55,Low Priority
+154,India,Hyderabad,Apna Chicken Centre,9000786661,https://maps.app.goo.gl/MtDJW9dmikDaxtkp9,Restaurant,Restaurant,3.7,3,0.55,Low Priority
+155,India,Hyderabad,Vasaara Coffee Shop,9391150741,https://maps.app.goo.gl/G1xaAtzHDSv78owc6,Cafe,Restaurant,4.7,415,0.55,Low Priority
+156,India,Hyderabad,7 Sisters,9398682574,https://maps.app.goo.gl/gs3hFKfXUCbHS5VS8,Restaurant,Restaurant,4.3,3521,0.55,Low Priority
+157,India,Hyderabad,Mazuri Cafe & Restaurant,4035162387,https://maps.app.goo.gl/6f4sHbsDRkqE4J8i9,Restaurant,Restaurant,4.1,951,0.55,Low Priority
+158,India,Hyderabad,FLURYS Banjara Hills,9063246706,https://maps.app.goo.gl/YaJhPDbVt3ToBQhn7,Cafe,Restaurant,4.7,129,0.55,Low Priority
+159,India,Hyderabad,Grollo’s Pizza Cafe,8096858865,https://maps.app.goo.gl/jcY1tYkjaxVXotQa7,Cafe,Restaurant,4.5,144,0.55,Low Priority
+160,India,Hyderabad,JUICE TIME,9100123527,https://maps.app.goo.gl/2oPX2bBvHBKMaP5BA,Cafe,Restaurant,4.3,6,0.55,Low Priority
+161,India,Hyderabad,Street View Express,9642502620,https://maps.app.goo.gl/Htz4hwLygre3HPf97,Restaurant,Restaurant,3.8,60,0.55,Low Priority
+162,India,Hyderabad,SmokeShack,6303878979,https://maps.app.goo.gl/BsKvspp28QtMwe6f8,Restaurant,Restaurant,4.7,979,0.55,Low Priority
+163,India,Hyderabad,S'wich,9000306192,https://maps.app.goo.gl/fZcfGYYuo4fYYkvh8,Restaurant,Restaurant,5.0,3,0.55,Low Priority
+164,India,Hyderabad,MAX PIZZA,7032917754,https://maps.app.goo.gl/9AUyU26pfyRpx4XW9,Restaurant,Restaurant,4.0,52,0.55,Low Priority
+165,India,Hyderabad,Dine O' China,8790660055,https://maps.app.goo.gl/SvJcNcFtGybARbBD7,Restaurant,Restaurant,4.2,648,0.55,Low Priority
+166,India,Hyderabad,Komali Fast Food,9948181839,https://maps.app.goo.gl/abseUr3pzsoAHUhH6,Restaurant,Restaurant,4.0,5,0.55,Low Priority
+167,India,Hyderabad,Nani' sri sai mess,8712220220,https://maps.app.goo.gl/QmhTuJyMeWN8jdso6,Restaurant,Restaurant,4.1,73,0.55,Low Priority
+168,India,Hyderabad,BALAJI HOTEL,7735095558,https://maps.app.goo.gl/NzDEVpgpR7r54gDK8,Restaurant,Restaurant,3.7,81,0.55,Low Priority
+169,USA,Chicago,Americana Submarine,13129221275,https://maps.app.goo.gl/4PLnu8a6ayPnqitP7,Restaurant,Restaurant,4.2,210,0.55,Low Priority
+170,USA,Chicago,Ewing Annex Hotel,13129399120,https://maps.app.goo.gl/vjF6Jz8oV2rB44mj6,Hotel,Hotel,3.2,58,0.55,Low Priority
+171,USA,Chicago,Rustle & Roux,13122852330,https://maps.app.goo.gl/bCUJuLqt3rXASCV9A,Restaurant,Restaurant,3.9,137,0.55,Low Priority
+172,USA,Chicago,Jimmy John's,13124246000,https://maps.app.goo.gl/AT9NiV4VcggR3RJBA,Restaurant,Restaurant,3.5,35,0.55,Low Priority
+173,USA,Chicago,Sushi San Willis Tower,13124287694,https://maps.app.goo.gl/nvGC4G49wbPhHjgQ7,Restaurant,Restaurant,4.4,74,0.55,Low Priority
+174,India,Hyderabad,SPRC Luxury Rooms,9705444482,https://maps.app.goo.gl/kk4aB5L1PNp7u2ws5,Hotel,Hotel,5.0,74,0.55,Low Priority
+175,India,Hyderabad,Bagara Natu Ruchulu,9030703026,https://maps.app.goo.gl/3QZj7j31QbYxchcLA,Restaurant,Restaurant,4.2,19,0.55,Low Priority
+176,India,Hyderabad,New Bombay Spicy Family Dhaba,9618339815,https://maps.app.goo.gl/HZAfA7JSTBMLqJgm8,Restaurant,Restaurant,3.9,53,0.55,Low Priority
+177,India,Hyderabad,Anvi's Sweet Creations (Home baker),8985548921,https://maps.app.goo.gl/CTBsAf9qEwsa23KG6,Cafe,Restaurant,5.0,23,0.55,Low Priority
+178,India,Hyderabad,Hotel Mallikarjuna,9490674444,https://maps.app.goo.gl/iuJW9JeWg9XhTLYQ6,Restaurant,Restaurant,4.6,28,0.55,Low Priority
+179,India,Hyderabad,AHA RESTAURANT ISNAPUR,7989111920,https://maps.app.goo.gl/f9z1iJmVZBg7Wtt38,Restaurant,Restaurant,3.3,68,0.55,Low Priority
+180,India,Hyderabad,"BB,s FRIED CHICKEN",9390098615,https://maps.app.goo.gl/iYwfcbqR4H79DLq78,Restaurant,Restaurant,5.0,55,0.55,Low Priority
+181,India,Hyderabad,Woodland Family Restaurant,8500008723,https://maps.app.goo.gl/w6sFLrVV4uPQMGTv6,Restaurant,Restaurant,3.0,74,0.55,Low Priority
+182,India,Hyderabad,Hotel O PVR Grand Luxury Rooms,1246201464,https://maps.app.goo.gl/HhwBpkuP5yRGLrpN8,Hotel,Hotel,3.8,5,0.55,Low Priority
+183,India,Hyderabad,Kritunga Restaurant,7075537553,https://maps.app.goo.gl/Sew9y3DhtfkEoTVP7,Restaurant,Restaurant,3.6,1524,0.55,Low Priority
+184,India,Hyderabad,Madhu Lodge,9052230123,https://maps.app.goo.gl/CHmfNGrB4179xWT86,Hotel,Hotel,0.0,0,0.55,Low Priority
+185,India,Hyderabad,Grand Chocolate House Bake,9747777014,https://maps.app.goo.gl/B5foaZAVEXfjSxuW9,Cafe,Restaurant,4.5,6,0.55,Low Priority
+186,India,Hyderabad,Shiva Enterprises,7674976076,https://maps.app.goo.gl/LU6qsoJo8Xp16ahy9,Restaurant,Restaurant,3.0,1,0.55,Low Priority
+187,India,Hyderabad,Squar Inn Lodge,9493425555,https://maps.app.goo.gl/QHryxmo7uTns58yb8,Hotel,Hotel,3.9,377,0.55,Low Priority
+188,India,Hyderabad,Hotel Pankaj Palace,9393966033,https://maps.app.goo.gl/PemutoWfaZeYjMJ4A,Hotel,Hotel,3.9,961,0.55,Low Priority
+189,India,Hyderabad,Swamy Tiffin Center,9676003538,https://maps.app.goo.gl/AWKMGZaDP3uNFmjH7,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+190,India,Hyderabad,Sri Vinayaka Fast Food Center,7032502445,https://maps.app.goo.gl/SqJkWisPFEKc8tcY6,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+191,India,Hyderabad,BABAI HOTEL,7981409295,https://maps.app.goo.gl/9CmHPvqH8oS99u6R9,Restaurant,Restaurant,4.5,2,0.55,Low Priority
+192,India,Hyderabad,Raghavendra Tiffin center,9676114323,https://maps.app.goo.gl/oshuFV1b5qbqSAKm9,Restaurant,Restaurant,3.8,11,0.55,Low Priority
+193,India,Hyderabad,Saddam Chicken and Mutton Center,9963385963,https://maps.app.goo.gl/YBzD6Wf1esX11Mr1A,Restaurant,Restaurant,5.0,2,0.55,Low Priority
+194,India,Hyderabad,The Grace Pizza Room,8121442558,https://maps.app.goo.gl/1iBvxaSWre4PBigQ6,Restaurant,Restaurant,2.8,4,0.55,Low Priority
+195,India,Hyderabad,Bhanushree Tea Stall,9000578314,https://maps.app.goo.gl/9JyHJxxnAVhJS3or6,Cafe,Restaurant,0.0,0,0.55,Low Priority
+196,India,Hyderabad,Diamond hotel,7032449313,https://maps.app.goo.gl/b3VWXxwcyzcwwNoB6,Restaurant,Restaurant,2.1,14,0.55,Low Priority
+197,India,Hyderabad,Paradise Biryani | Muthangi,4067408400,https://maps.app.goo.gl/A22kSQiz6sNjow9L7,Restaurant,Restaurant,4.2,1543,0.55,Low Priority
+198,India,Hyderabad,Uma Maheshwara Fast Food,9505782108,https://maps.app.goo.gl/B8g3oha41CHkKXx28,Restaurant,Restaurant,3.0,2,0.55,Low Priority
+199,USA,Chicago,Changde Vermicelli 常德米粉,13128261115,Changde Vermicelli 常德米粉,Restaurant,Restaurant,4.7,41,0.55,Low Priority
+200,USA,Chicago,Te Cake,13123748922,https://maps.app.goo.gl/HUtAmWnvzPrw3tAc7,Cafe,Restaurant,4.5,91,0.55,Low Priority
+201,USA,Chicago,Yi Shou Dian 一手店,13127636909,https://maps.app.goo.gl/6gVJZrg4cVHbXw5Z6,Restaurant,Restaurant,3.6,42,0.55,Low Priority
+202,USA,Chicago,Szechuan Bistro,13122650047,https://maps.app.goo.gl/no5vCHp7m6pnhEyf7,Restaurant,Restaurant,4.3,160,0.55,Low Priority
+203,USA,Chicago,Wing yip breakfast,13122852716,https://maps.app.goo.gl/7y2siLYSSZ2A793TA,Restaurant,Restaurant,4.1,92,0.55,Low Priority
+204,India,Hyderabad,Indiana Hotel,9515389780,https://maps.app.goo.gl/eLWqgNqzMK1SCTmP9,Cafe,Restaurant,4.1,1510,0.55,Low Priority
+205,India,Hyderabad,Chaya Hotel,9908530056,https://maps.app.goo.gl/1fC41HXBKSgF9R5z7,Restaurant,Restaurant,4.3,12,0.55,Low Priority
+206,India,Hyderabad,5 Star Grand Premium,8556879999,https://maps.app.goo.gl/GANpt6bhVLvcmAv1A,Hotel,Hotel,4.4,116,0.55,Low Priority
+207,India,Hyderabad,Flagship 60526 5 Star Grand,1246201614,https://maps.app.goo.gl/2rk7uBuP3bf6DBqMA,Hotel,Hotel,4.4,116,0.55,Low Priority
+208,India,Hyderabad,5 Star Grand,6309288978,https://maps.app.goo.gl/2dS6bi2sqUjt39Xm8,Hotel,Hotel,4.2,374,0.55,Low Priority
+209,India,Hyderabad,SriGayatri Tiffin's Meals Pure Veg,8341419502,https://maps.app.goo.gl/6ktMZFzs33kpaimb8,Restaurant,Restaurant,3.6,130,0.55,Low Priority
+210,India,Hyderabad,Komal's Kitchen,9765458803,https://maps.app.goo.gl/37tWMfQot4KFCjdq8,Restaurant,Restaurant,4.5,11,0.55,Low Priority
+211,India,Hyderabad,SREE COFFEE DELIGHT SNACKS & ICE CREAMS,8074067733,https://maps.app.goo.gl/frrNvNKJuDK3xXNLA,Cafe,Restaurant,5.0,2,0.55,Low Priority
+212,India,Hyderabad,Galaxy Home's,9392257475,https://maps.app.goo.gl/qMUfYQ28JSJ3NUuN8,Hotel,Hotel,5.0,4,0.55,Low Priority
+213,India,Hyderabad,Golden Farmhouse,9848399342,https://maps.app.goo.gl/iw1XurZLkYwRimQi9,Hotel,Hotel,3.8,344,0.55,Low Priority
+214,India,Hyderabad,Indiana Bakery,8186901436,https://maps.app.goo.gl/s91Q6byQ9AYxYC3g8,Cafe,Restaurant,4.1,413,0.55,Low Priority
+215,India,Hyderabad,DIANA RESTAURANT,9515805570,https://maps.app.goo.gl/K1Gka8LXF1zwxBde8,Restaurant,Restaurant,4.2,10,0.55,Low Priority
+216,India,Hyderabad,HOTEL APEX INN,7675008490,https://maps.app.goo.gl/PZ7k8ae4NN68wn436,Hotel,Hotel,4.3,116,0.55,Low Priority
+217,India,Hyderabad,Annamayya pure veg,9704071233,https://maps.app.goo.gl/HqABVoVaRHQLoSSN7,Restaurant,Restaurant,4.2,203,0.55,Low Priority
+218,India,Hyderabad,King's Restaurant,8919249652,https://maps.app.goo.gl/sUtPQYTJ51MHd4Mi9,Restaurant,Restaurant,4.8,10,0.55,Low Priority
+219,India,Hyderabad,Fabhotel Blue Star Inn,7042424242,https://maps.app.goo.gl/K5CxD5ZnzvDrbyQV9,Hotel,Hotel,5.0,4,0.55,Low Priority
+220,India,Hyderabad,Hotel Capcon Hyderabad Airport,9072306000,https://maps.app.goo.gl/3agpvf7Z2WaMWW4x9,Hotel,Hotel,4.8,112,0.55,Low Priority
+221,India,Hyderabad,Hotel O A R International,1246201614,https://maps.app.goo.gl/9Wh5HkS6ocvkHKfy9,Hotel,Hotel,3.9,2384,0.55,Low Priority
+222,India,Hyderabad,Hotel La Sky Boutique,9704214400,https://maps.app.goo.gl/iqb8YfLAvuTtKsrL6,Hotel,Hotel,4.6,770,0.55,Low Priority
+223,India,Hyderabad,COMFORT PRIME,8501004569,https://maps.app.goo.gl/FfeNmmM678Ce8Zay5,Hotel,Hotel,3.8,32,0.55,Low Priority
+224,India,Hyderabad,hotal DSR International Shamshabad,1246201614,https://maps.app.goo.gl/QUPTPnSqts74qRKaA,Hotel,Hotel,3.4,515,0.55,Low Priority
+225,India,Hyderabad,Sree Vengamamba Nelluri Vari Mess,9963266789,https://maps.app.goo.gl/maK5KNnKmkKNhDci7,Restaurant,Restaurant,3.2,18,0.55,Low Priority
+226,India,Hyderabad,Hotel VJR Residency,9705578142,https://maps.app.goo.gl/NvkryrVaA22CzxCA7,Hotel,Hotel,3.4,751,0.55,Low Priority
+227,India,Hyderabad,Sanatan Family Dhaba - Pure Veg,9121401195,https://maps.app.goo.gl/swcRh5x3Jz5ZjLxS6,Restaurant,Restaurant,4.0,40,0.55,Low Priority
+228,USA,Chicago,Neveria y Paleteria Jamay,17734448327,https://maps.app.goo.gl/JS35YxiarhFTyfAc6,Cafe,Restaurant,4.5,121,0.55,Low Priority
+229,USA,Chicago,Los Cantaritos,17736464015,https://maps.app.goo.gl/QKmGFWwqXvg42uyP7,Restaurant,Restaurant,4.3,234,0.55,Low Priority
+230,USA,Chicago,Beka's Cookie Co.,17086635998,https://maps.app.goo.gl/LWLhrtdz5XEUrShv7,Cafe,Restaurant,5.0,1,0.55,Low Priority
+231,USA,Chicago,The Oven,13122888572,https://maps.app.goo.gl/m2Rd2h5UiuBU7qAJ9,Restaurant,Restaurant,4.3,93,0.55,Low Priority
+232,USA,Chicago,Club 81 Too,17736464292,https://maps.app.goo.gl/1zzhV4G8zDMFEadZ9,Restaurant,Restaurant,4.5,339,0.55,Low Priority
+233,India,Hyderabad,Hyderabad House,9246155310,https://maps.app.goo.gl/HMgG9vgZfd7WdTnf7,Restaurant,Restaurant,3.8,4695,0.55,Low Priority
+234,India,Hyderabad,SAADHAN BAR AND RESTAURANT,8309561269,https://maps.app.goo.gl/XxLGjyLhGp6Twv166,Restaurant,Restaurant,3.9,235,0.55,Low Priority
+235,India,Hyderabad,Capital O 63860 Hotel Deccan Park,1246201614,https://maps.app.goo.gl/8VJ3n4wCHUgzhbUE9,Hotel,Hotel,4.3,9,0.55,Low Priority
+236,India,Hyderabad,H R TEA POINTS,9666626452,https://maps.app.goo.gl/S33v4rF4qA4UL3zY8,Restaurant,Restaurant,4.7,3,0.55,Low Priority
+237,India,Hyderabad,Tea Time,7842424646,https://maps.app.goo.gl/ECFyX3BLMPB7iqS28,Cafe,Restaurant,4.2,261,0.55,Low Priority
+238,India,Hyderabad,Shreshtam Gateway Hotel,8897775868,https://maps.app.goo.gl/BXeWnt8x2yFBJG7c9,Hotel,Hotel,4.5,43,0.55,Low Priority
+239,India,Hyderabad,Hotel VSR International,8555062420,https://maps.app.goo.gl/JhLy6aM5v3njv6zu8,Hotel,Hotel,4.4,189,0.55,Low Priority
+240,India,Hyderabad,Hotel O Grand Vista,9313931393,https://maps.app.goo.gl/1qei8FiCV84c9yC29,Hotel,Hotel,0.0,0,0.55,Low Priority
+241,India,Hyderabad,Annamayya Pure Veg,9959194411,https://maps.app.goo.gl/HitBHf4oJjRoHcHK9,Restaurant,Restaurant,4.0,1343,0.55,Low Priority
+242,India,Hyderabad,Sky International Restaurant,9492072916,https://maps.app.goo.gl/VeMiWB7zWGs5cNZB7,Restaurant,Restaurant,4.7,297,0.55,Low Priority
+243,India,Hyderabad,Taj Restaurant,9294000873,https://maps.app.goo.gl/TxdgDYW9745kkYWi8,Restaurant,Restaurant,3.7,2167,0.55,Low Priority
+244,India,Hyderabad,Flymenu lounge,9000297892,https://maps.app.goo.gl/RDp5GBYboMjwG4u89,Restaurant,Restaurant,4.8,26,0.55,Low Priority
+245,India,Hyderabad,PPH Living S Grand,8800806807,https://maps.app.goo.gl/MgYUzdt8oG7TVAtF7,Hotel,Hotel,3.2,5,0.55,Low Priority
+246,India,Hyderabad,BHIMAVARAM RUCHULU,7396141628,https://maps.app.goo.gl/WAKPDB1bLuBCJdJz7,Restaurant,Restaurant,3.8,28,0.55,Low Priority
+247,India,Hyderabad,Chicken Bites,6303238572,https://maps.app.goo.gl/3uAJJWrpxTvY4zD9A,Restaurant,Restaurant,3.4,36,0.55,Low Priority
+248,India,Hyderabad,Mohemmedia Resturant,9396463231,https://maps.app.goo.gl/v4hmP7tfuSHTrRRi6,Restaurant,Restaurant,3.0,3,0.55,Low Priority
+249,India,Hyderabad,YES BAWARCHI Multi Cuisine Restaurant,9014447866,https://maps.app.goo.gl/HVmSFcRBB1z4jnaD7,Restaurant,Restaurant,3.5,6044,0.55,Low Priority
+250,India,Hyderabad,KBN Hotel,8466067785,https://maps.app.goo.gl/JWV5nYQzyN3BkHU17,Restaurant,Restaurant,4.0,21,0.55,Low Priority
+251,India,Hyderabad,NEW STAR HOTEL,9951001975,https://maps.app.goo.gl/oS5dGB6zzeRPe4m98,Restaurant,Restaurant,3.0,2,0.55,Low Priority
+252,India,Hyderabad,SAIRAM TIFFINS,9550075743,https://maps.app.goo.gl/EJGD8fB1eF8euE4C9,Restaurant,Restaurant,5.0,3,0.55,Low Priority
+253,India,Hyderabad,New prince restaurant,8519983811,https://maps.app.goo.gl/tWmAkz1YyPiJsbqJA,Restaurant,Restaurant,3.7,40,0.55,Low Priority
+254,India,Hyderabad,Hot Spot Food And Restaurant,9885254562,https://maps.app.goo.gl/RZHBvk6xiotB6JTa9,Restaurant,Restaurant,3.8,188,0.55,Low Priority
+255,India,Hyderabad,K.G.N. Hotel,8008089067,https://maps.app.goo.gl/zvGEJicrQr9T5fZ27,Restaurant,Restaurant,3.6,20,0.55,Low Priority
+256,India,Hyderabad,BISMILLAH HOTEL BIRYANI HOUSE,9912751770,https://maps.app.goo.gl/n6dMBXHrnSR5WPWN7,Restaurant,Restaurant,3.8,10,0.55,Low Priority
+257,India,Hyderabad,Aha! Food Corner,7013620148,https://maps.app.goo.gl/pbd4gFSWfMWmWJ62A,Restaurant,Restaurant,5.0,7,0.55,Low Priority
+258,USA,Chicago,El Forastero,17735434350,https://maps.app.goo.gl/TBBvsb2AS74Wu72w8,Restaurant,Restaurant,4.4,216,0.55,Low Priority
+259,USA,Chicago,Harbour Point Shrimp House,17088689240,https://maps.app.goo.gl/oxrk8R7VYHcU3fAZA,Restaurant,Restaurant,4.3,1013,0.55,Low Priority
+260,USA,Chicago,La Isla Bonita,17737010207,https://maps.app.goo.gl/nbsoVbgkT7iGjaTZ6,Restaurant,Restaurant,4.2,141,0.55,Low Priority
+261,India,Hyderabad,Waffle whizz,7286952022,https://maps.app.goo.gl/XUEg7JBoxQycZ6F29,Restaurant,Restaurant,4.8,100,0.55,Low Priority
+262,India,Hyderabad,SANNIDHI CHAI BAR,7842386296,https://maps.app.goo.gl/kSLHpNLj8JmsBi1Z6,Cafe,Restaurant,0.0,0,0.55,Low Priority
+263,India,Hyderabad,T Square- Tasty Terminal,9441954990,https://maps.app.goo.gl/xbcDGzaXUFTxV8iE6,Restaurant,Restaurant,4.9,33,0.55,Low Priority
+264,India,Hyderabad,Rimberio Fast Food Dum Biryani,9573918569,https://maps.app.goo.gl/yiFPCPxKWacj5X7B9,Restaurant,Restaurant,5.0,13,0.55,Low Priority
+265,India,Hyderabad,SRI SAI JYOTHSNA MESS,7337230999,https://maps.app.goo.gl/GRTU1AupEUFxed4N6,Restaurant,Restaurant,4.5,4,0.55,Low Priority
+266,India,Hyderabad,Orange street,9640722400,https://maps.app.goo.gl/wH84141vXqwzYr7y7,Restaurant,Restaurant,4.6,21,0.55,Low Priority
+267,India,Hyderabad,"Shaker fish point, Ambedkar statue, Shamshabad.",9346946917,https://maps.app.goo.gl/X6houuh8AeNxw3Hq8,Restaurant,Restaurant,5.0,5,0.55,Low Priority
+268,India,Hyderabad,M S BAKERS,8555858449,https://maps.app.goo.gl/MgT33bNA91Rrbyjh7,Cafe,Restaurant,4.9,216,0.55,Low Priority
+269,India,Hyderabad,Indian Gas,9490284510,https://maps.app.goo.gl/ur49x5eH7BKNjJo37,Restaurant,Restaurant,5.0,6,0.55,Low Priority
+270,India,Hyderabad,Hotel O AR Comfort,1246201614,https://maps.app.goo.gl/2NMz27E4hiF71aRM7,Hotel,Hotel,1.0,1,0.55,Low Priority
+271,India,Hyderabad,Desi Pakwaan,9959528444,https://maps.app.goo.gl/tAmscjat9KgeoRVCA,Restaurant,Restaurant,4.6,167,0.55,Low Priority
+272,India,Hyderabad,Hotel Savera,9700837090,https://maps.app.goo.gl/EkPtN3LVuQ4TPrqi8,Restaurant,Restaurant,3.8,165,0.55,Low Priority
+273,India,Hyderabad,Andhra Meals & curry point,9392020227,https://maps.app.goo.gl/B7nyhzDZ8EQovMPbA,Restaurant,Restaurant,4.8,5,0.55,Low Priority
+274,India,Hyderabad,Srinika Grand RESTAURANT,9951145455,https://maps.app.goo.gl/cy2oRzxM2rXrNQSN8,Restaurant,Restaurant,4.7,58,0.55,Low Priority
+275,India,Hyderabad,SRI VINAYAKA FRUIT JUICE CENTER,9704765717,https://maps.app.goo.gl/4SVRrgnm1d7RAMgm8,Cafe,Restaurant,3.8,73,0.55,Low Priority
+276,India,Hyderabad,The food Junction,7257014333,https://maps.app.goo.gl/1gSGYLKxURimyhyP6,Restaurant,Restaurant,4.7,101,0.55,Low Priority
+277,India,Hyderabad,Udupi Sannidhi,9885293007,https://maps.app.goo.gl/2xA1E7cRSne4bZHc7,Restaurant,Restaurant,3.5,1119,0.55,Low Priority
+278,India,Hyderabad,Nandini Foods,7981342619,https://maps.app.goo.gl/7FWePdH6f836FHbB7,Restaurant,Restaurant,4.0,1,0.55,Low Priority
+279,India,Hyderabad,Pushparaj Hot Chips,9489375846,https://maps.app.goo.gl/jer163YoYFL8Bneu5,Cafe,Restaurant,3.3,4,0.55,Low Priority
+280,India,Hyderabad,Gokul Mithai Vatika,8499847021,https://maps.app.goo.gl/7f97NE2CJYtF4WBs9,Cafe,Restaurant,5.0,4,0.55,Low Priority
+281,India,Hyderabad,Friends Cool Zone,9700873315,https://maps.app.goo.gl/HbqTYUeiyaU1efJ48,Cafe,Restaurant,5.0,1,0.55,Low Priority
+282,India,Hyderabad,KGN Fast Food,9700848379,https://maps.app.goo.gl/tw312EXVjPULP3ga9,Restaurant,Restaurant,3.3,3,0.55,Low Priority
+283,India,Hyderabad,The Chocolate Love,7989866903,https://maps.app.goo.gl/1dniKiFddQbb5LqPA,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+284,India,Hyderabad,FRIED WINGS N TEA,9493444608,https://maps.app.goo.gl/MaK14Bo9Q5Hx7HPY8,Restaurant,Restaurant,4.9,7,0.55,Low Priority
+285,India,Hyderabad,Airport Bawarchi,9966696311,https://maps.app.goo.gl/tLNwUkaq3MWdqLov9,Restaurant,Restaurant,3.7,9261,0.55,Low Priority
+286,USA,Chicago,Blanquita's Bakery,17739022009,https://maps.app.goo.gl/s3H5EVG1ZfmzUo6L8,Cafe,Restaurant,4.3,38,0.55,Low Priority
+287,USA,Chicago,Paleteria Mi Lindo Michoacán,17733748337,https://maps.app.goo.gl/GEW8172UV5icDCNb9,Cafe,Restaurant,4.1,256,0.55,Low Priority
+288,USA,Chicago,Nicky'z Gyros,17739676495,https://maps.app.goo.gl/4UaNNii51PABEy3S7,Restaurant,Restaurant,4.2,180,0.55,Low Priority
+289,USA,Chicago,MAR & SUCHII MARISCOS,18722280300,https://maps.app.goo.gl/onR9SFoUXoHbJN4D6,Restaurant,Restaurant,3.8,193,0.55,Low Priority
+290,USA,Chicago,Gorditas Loli's,17739785090,https://maps.app.goo.gl/MAVhjy63odVncEb1A,Restaurant,Restaurant,4.4,561,0.55,Low Priority
+291,India,Hyderabad,Swad of Grandma Pure Veg Restaurant,6300073606,https://maps.app.goo.gl/eBY5mxzLonb2Wuiu6,Restaurant,Restaurant,4.7,320,0.55,Low Priority
+292,India,Hyderabad,BROTHERS KITCHEN,9030894808,https://maps.app.goo.gl/NPM6TfcLYU4GHxMf9,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+293,India,Hyderabad,Crispy Chicken,7674843636,https://maps.app.goo.gl/e8koEMmqHzXDhKM16,Restaurant,Restaurant,3.7,3,0.55,Low Priority
+294,India,Hyderabad,Khan Sab Chicken Pakodi,8008483805,https://maps.app.goo.gl/ZAhYxNgS96xTLXqA9,Restaurant,Restaurant,4.5,2,0.55,Low Priority
+295,India,Hyderabad,Mumbai vada pav,7993391010,https://maps.app.goo.gl/NaVRfCmBTjdX6WCfA,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+296,India,Hyderabad,Tea Time Cum Food Court,8939548884,https://maps.app.goo.gl/wD2ziww8RGYZg4sw9,Restaurant,Restaurant,3.3,42,0.55,Low Priority
+297,India,Hyderabad,TUMMY FLAMES,9553634736,https://maps.app.goo.gl/umFx6ch16g2oDDuF8,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+298,India,Hyderabad,Madras filter coffee(MFCo) ISB,9885345459,https://maps.app.goo.gl/xpyQgDWr1Rok37h49,Cafe,Restaurant,5.0,1,0.55,Low Priority
+299,India,Hyderabad,Goel Dining Hall,4023007000,https://maps.app.goo.gl/dEUPENC2rji4VvWM8,Restaurant,Restaurant,4.0,444,0.55,Low Priority
+300,India,Hyderabad,THE CAMPUS CAFE,8897134319,https://maps.app.goo.gl/ufnNwLFnMD4M8zXi8,Cafe,Restaurant,5.0,1,0.55,Low Priority
+301,India,Hyderabad,Wok & Wok,9494530404,https://maps.app.goo.gl/hfzZNkoUqzxw7KCB6,Restaurant,Restaurant,4.1,9,0.55,Low Priority
+302,India,Hyderabad,Mouthful Biryani,7358456165,https://maps.app.goo.gl/tSKusLGFno1GRuru6,Restaurant,Restaurant,2.8,14,0.55,Low Priority
+303,India,Hyderabad,Gobblers Rolls & Bowls,8143761756,https://maps.app.goo.gl/ThmHu24RoDrgYpde6,Restaurant,Restaurant,3.7,7,0.55,Low Priority
+304,India,Hyderabad,Maa Annapurna Food Court,9182984761,https://maps.app.goo.gl/p9mAWGSTnyVgisFR7,Restaurant,Restaurant,4.7,22,0.55,Low Priority
+305,India,Hyderabad,Burgers N Pizzas,7386710616,https://maps.app.goo.gl/GbrrYcnocVPhhmz57,Restaurant,Restaurant,4.5,19,0.55,Low Priority
+306,India,Hyderabad,100N & Gourmet Shawarma,9154943513,https://maps.app.goo.gl/1jJjH4XaV7fShBeT9,Restaurant,Restaurant,3.0,24,0.55,Low Priority
+307,India,Hyderabad,Akira Tiffins,9618810609,https://maps.app.goo.gl/FuCAARZyYSRnkK7V8,Restaurant,Restaurant,4.4,19,0.55,Low Priority
+308,India,Hyderabad,Double shot Cafe,7989883759,https://maps.app.goo.gl/MXaycjpuV6LNuaqC9,Cafe,Restaurant,4.6,127,0.55,Low Priority
+309,India,Hyderabad,The Kachori World,8521064490,https://maps.app.goo.gl/GyKxvJ5kDzV76twf9,Restaurant,Restaurant,4.1,55,0.55,Low Priority
+310,India,Hyderabad,Brownie Point TNGO's Colony,9912408181,https://maps.app.goo.gl/x1rR3U64xsFG7Ux16,Cafe,Restaurant,4.6,30,0.55,Low Priority
+311,India,Hyderabad,CAFE 74,6301730136,https://maps.app.goo.gl/nLN7AckxLESCYr4y7,Cafe,Restaurant,0.0,0,0.55,Low Priority
+312,India,Hyderabad,Friends Food,9133993170,https://maps.app.goo.gl/7T8ia1vvZ9bTk7Ue6,Restaurant,Restaurant,4.8,8,0.55,Low Priority
+313,India,Hyderabad,Supreeth Curries and Meals,9888966641,https://maps.app.goo.gl/pnrBdR6iWHbuf5D28,Restaurant,Restaurant,3.8,320,0.55,Low Priority
+314,India,Hyderabad,JALAPENOS MEXICAN KITCHEN - TNGO,8106773258,https://maps.app.goo.gl/XeZrtZdbmKzcfG4A9,Restaurant,Restaurant,4.5,81,0.55,Low Priority
+315,India,Hyderabad,Narahari’s Kitchen,8015473486,https://maps.app.goo.gl/JJsTzptWeULdaNHu5,Restaurant,Restaurant,4.8,25,0.55,Low Priority
+316,USA,Chicago,Nayos African Cuisines,12243790419,https://maps.app.goo.gl/VtBkbEDwRPFy8GWX8,Restaurant,Restaurant,4.5,192,0.55,Low Priority
+317,USA,Chicago,ZENSHI Handcrafted Sushi,17732741287,https://maps.app.goo.gl/arTLZMvXHTFPBFUHA,Restaurant,Restaurant,2.0,4,0.55,Low Priority
+318,USA,Chicago,Parkside Gyros,17733380321,https://maps.app.goo.gl/bsQeiTN4Nv7K6TBa8,Restaurant,Restaurant,4.2,244,0.55,Low Priority
+319,USA,Chicago,LG Restaurant,18723305230,https://maps.app.goo.gl/REZHv4nDrkwBmAz48,Restaurant,Restaurant,4.3,46,0.55,Low Priority
+320,USA,Chicago,La Puerta Negra Catina Grill,13129189047,https://maps.app.goo.gl/QtiLK6pSywYNiBdN8,Restaurant,Restaurant,4.0,12,0.55,Low Priority
+321,India,Hyderabad,KIRAN TEJA CHOWDARY NUVVULA,9059424999,https://maps.app.goo.gl/AQCR4bbwrC7fHxVV6,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+322,India,Hyderabad,Boba bhai korean burger shop,7975673970,https://maps.app.goo.gl/5dbzgmGs6MGGi2qq9,Restaurant,Restaurant,3.4,18,0.55,Low Priority
+323,India,Hyderabad,SNACKBITE,7893194466,https://maps.app.goo.gl/rSUwCLbw68BLQq1u9,Cafe,Restaurant,4.8,44,0.55,Low Priority
+324,India,Hyderabad,Sto Piato,9182596571,https://maps.app.goo.gl/w73wFQ41XJnNuAvL7,Restaurant,Restaurant,4.9,9,0.55,Low Priority
+325,India,Hyderabad,Norfest - The Dhaba,9899404258,https://maps.app.goo.gl/vszXo7atjYFTqkFNA,Restaurant,Restaurant,3.7,48,0.55,Low Priority
+326,India,Hyderabad,YAMATO KITCHEN,8143447274,https://maps.app.goo.gl/B8UnUt4pmVfyhZNR6,Restaurant,Restaurant,4.5,22,0.55,Low Priority
+327,India,Hyderabad,Sanaya Kitchen,9199981714,https://maps.app.goo.gl/gmZaZ2tdnynmFQCP6,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+328,India,Hyderabad,THE OG SHAWARMA,9875462629,https://maps.app.goo.gl/RwNaXv1i6snmFT5k8,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+329,India,Hyderabad,Satya Deva Women's Pg & Guest Inn,9492876780,https://maps.app.goo.gl/QvdrXX8zGQ64sFr37,Hotel,Hotel,5.0,5,0.55,Low Priority
+330,India,Hyderabad,Hyde Kitchen,7893296187,https://maps.app.goo.gl/8YZWu27fieawLPxp9,Restaurant,Restaurant,4.2,891,0.55,Low Priority
+331,India,Hyderabad,ASN WOMENS LUXURY PG,8185006939,https://maps.app.goo.gl/3j4bTYiupwCEGgN69,Hotel,Hotel,4.7,71,0.55,Low Priority
+332,India,Hyderabad,DCube Desserts Cafe,9985128411,https://maps.app.goo.gl/q2YPG5xPy134gy289,Restaurant,Restaurant,4.8,155,0.55,Low Priority
+333,India,Hyderabad,La Pino’z Pizza Gachibowli,8238083232,https://maps.app.goo.gl/YGj1UcMdRTkQrLWB8,Restaurant,Restaurant,4.1,211,0.55,Low Priority
+334,India,Hyderabad,Aaha Bhojanam,8074353553,https://maps.app.goo.gl/nEFNmBSdooBZ6E8L9,Restaurant,Restaurant,4.2,288,0.55,Low Priority
+335,India,Hyderabad,RAJU GARI BIRYANI - GOWLIDODDY,7702903822,https://maps.app.goo.gl/FSRvkjUUzV9KSncF6,Restaurant,Restaurant,2.2,187,0.55,Low Priority
+336,India,Hyderabad,MARS CANTEEN,7981426048,https://maps.app.goo.gl/63kBiwR1EGJENmLYA,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+337,India,Hyderabad,Mr. Sandwich - Gachibowli - Financial District,7337230311,https://maps.app.goo.gl/g27kjBppR8vokXM8A,Restaurant,Restaurant,4.6,24,0.55,Low Priority
+338,India,Hyderabad,Aboodh arab cafe,9745684314,https://maps.app.goo.gl/MtLK4x16fCdqntLS8,Restaurant,Restaurant,5.0,6,0.55,Low Priority
+339,India,Hyderabad,Athidhi hotel rooms & suites,6281687979,https://maps.app.goo.gl/nvgwxpeJTYEgaGsQ8,Hotel,Hotel,4.0,209,0.55,Low Priority
+340,India,Hyderabad,Aahana multi cuisine restaurant,8688936999,https://maps.app.goo.gl/DNmYViJbRezBopej6,Restaurant,Restaurant,4.1,367,0.55,Low Priority
+341,India,Hyderabad,Spazio Food Court,7893345269,https://maps.app.goo.gl/V3zHVauicHJRBFEq8,Restaurant,Restaurant,5.0,5,0.55,Low Priority
+342,India,Hyderabad,Ellipaya Karam Express Gachibowli,9440355204,https://maps.app.goo.gl/DzP3kgbubU4QtMSq9,Restaurant,Restaurant,4.2,76,0.55,Low Priority
+343,USA,Chicago,Taqueria Hernandez,17732741519,https://maps.app.goo.gl/TzYFKJPmv9JtCa4q9,Restaurant,Restaurant,4.4,534,0.55,Low Priority
+344,USA,Chicago,La Michoacana Don Chuy,17733446178,https://maps.app.goo.gl/Fw9mAJcD9dukagqb9,Cafe,Restaurant,4.8,132,0.55,Low Priority
+345,USA,Chicago,La Choza Mexican Grill,17734652162,https://maps.app.goo.gl/TyzdioCEEe6XsPXu6,Restaurant,Restaurant,4.3,300,0.55,Low Priority
+346,USA,Chicago,Urban Tables,17738071366,https://maps.app.goo.gl/EEkXbZKy2733ng5n7,Restaurant,Restaurant,4.1,19,0.55,Low Priority
+347,USA,Chicago,Panaderia Evita,17735089557,https://maps.app.goo.gl/5QdsnkC8q5RjCeop6,Restaurant,Restaurant,4.2,82,0.55,Low Priority
+348,India,Hyderabad,FLAVIO (experience the fusion),8309844877,https://maps.app.goo.gl/K4m2nDjCGMaiy1gy5,Restaurant,Restaurant,4.8,8,0.55,Low Priority
+349,India,Hyderabad,Chai & Co,8978040044,https://maps.app.goo.gl/EbdY2oCH4K699ypQ7,Cafe,Restaurant,3.9,188,0.55,Low Priority
+350,India,Hyderabad,WAFFLE CORNER,8309844877,https://maps.app.goo.gl/LUE7Vq1f7vUvSqr26,Cafe,Restaurant,4.5,46,0.55,Low Priority
+351,India,Hyderabad,Chai Time,9000264763,https://maps.app.goo.gl/3vYnwqPSmDr2uYfj9,Restaurant,Restaurant,4.4,345,0.55,Low Priority
+352,India,Hyderabad,AKSHAYA JUICE BAR,9381413418,https://maps.app.goo.gl/Zb44v7ngn7s9bbrE7,Cafe,Restaurant,5.0,5,0.55,Low Priority
+353,India,Hyderabad,Mom's Homely Foods,9052165655,https://maps.app.goo.gl/o5LH6RH4XpyaBiUm9,Restaurant,Restaurant,4.7,15,0.55,Low Priority
+354,India,Hyderabad,T VANAMM Gowlidoddy,8886661552,https://maps.app.goo.gl/X3fNhTHfVrDkJQS57,Cafe,Restaurant,4.7,22,0.55,Low Priority
+355,India,Hyderabad,OM food kitchen,8789116689,https://maps.app.goo.gl/chrPrg55YqAacNxc6,Restaurant,Restaurant,4.5,10,0.55,Low Priority
+356,India,Hyderabad,Hotel Ammadi Chitti Chitti Nethy Idly,8885551997,https://maps.app.goo.gl/qtDPvBby4n79bkdF7,Restaurant,Restaurant,4.3,55,0.55,Low Priority
+357,India,Hyderabad,Dolphin Food Court,9010977267,https://maps.app.goo.gl/eBxQK9NeRfaxb6eF9,Restaurant,Restaurant,4.8,128,0.55,Low Priority
+358,India,Hyderabad,TASTY BITES,7981140746,https://maps.app.goo.gl/vopxpfenGswnt2Nw6,Restaurant,Restaurant,4.4,7,0.55,Low Priority
+359,India,Hyderabad,Godavari manduva,9392048728,https://maps.app.goo.gl/X6RuWifFRCfwzuCa6,Restaurant,Restaurant,4.0,4,0.55,Low Priority
+360,India,Hyderabad,The Shawarma Vlog,8985307788,https://maps.app.goo.gl/fLynuCKu9Uuz6h5x8,Restaurant,Restaurant,4.1,27,0.55,Low Priority
+361,India,Hyderabad,Scandy - Ice Candy - Gowlidoddy,8714914999,https://maps.app.goo.gl/Q44SsjS9NZuXtNpB9,Cafe,Restaurant,4.8,21,0.55,Low Priority
+362,India,Hyderabad,Abhinandan Guest House,9951496595,https://maps.app.goo.gl/dqy4teXea9gZbMkT6,Hotel,Hotel,3.2,62,0.55,Low Priority
+363,India,Hyderabad,The Hunger Station,8801299930,https://maps.app.goo.gl/eE3CGSeyouZ8YJ2fA,Restaurant,Restaurant,4.1,36,0.55,Low Priority
+364,India,Hyderabad,GirlFriend Mandi,7402474024,https://maps.app.goo.gl/w2Qvm9Cxevh8V14x6,Restaurant,Restaurant,4.8,25163,0.55,Low Priority
+365,India,Hyderabad,Tiffin Depot by Kinara Group of Hotels,8978687222,https://maps.app.goo.gl/nXii8MZZUzFBvZSHA,Restaurant,Restaurant,4.1,1879,0.55,Low Priority
+366,India,Hyderabad,JPT CHINESE FAST FOOD,8828844272,https://maps.app.goo.gl/6AxDFofbyeZdDT6x6,Restaurant,Restaurant,5.0,13,0.55,Low Priority
+367,India,Hyderabad,Vaibhavam Restaurant,7799755456,https://maps.app.goo.gl/qPvjAtZ3nTAE6X7S9,Restaurant,Restaurant,4.6,253,0.55,Low Priority
+368,India,Hyderabad,PUNJABI NAWABI,8341521693,https://maps.app.goo.gl/obRsVgSbghcWySBf6,Restaurant,Restaurant,3.8,52,0.55,Low Priority
+369,India,Hyderabad,Jodhpur Wala's Food House,9494863701,https://maps.app.goo.gl/CV1m2QAeHibQb8Kk7,Restaurant,Restaurant,3.8,2115,0.55,Low Priority
+370,India,Hyderabad,FOLK Residency Nanakramguda,9030124305,https://maps.app.goo.gl/fXv5wHXqjh2fUDucA,Hotel,Hotel,4.9,117,0.55,Low Priority
+371,India,Hyderabad,Chai Masthi,7207222084,https://maps.app.goo.gl/VBfWLWKYhrAiYnNf7,Cafe,Restaurant,4.9,36,0.55,Low Priority
+372,USA,Chicago,Panaderia Ayutla,17737649077,https://maps.app.goo.gl/QGkcaH5nQF5j1XNf8,Restaurant,Restaurant,4.6,191,0.55,Low Priority
+373,USA,Chicago,Qaato African Restaurant,17734656255,https://maps.app.goo.gl/XTFiTk7UUEzCz7jV9,Restaurant,Restaurant,4.9,9,0.55,Low Priority
+374,USA,Chicago,Taqueria Ciudad Hidalgo,17733389992,https://maps.app.goo.gl/Cx8EtTp5z31R4FZB8,Restaurant,Restaurant,4.3,459,0.55,Low Priority
+375,USA,Chicago,Chyros Famous Halal Food,17732178171,https://maps.app.goo.gl/nwFcWo8KjbKYd9qj9,Restaurant,Restaurant,4.8,225,0.55,Low Priority
+376,USA,Chicago,Tostini,17733448903,https://maps.app.goo.gl/AYCaTQF7crZGWp75A,Restaurant,Restaurant,4.8,219,0.55,Low Priority
+377,India,Hyderabad,Udipi's Upahar,7799807772,https://maps.app.goo.gl/buf7F5KsVx6wTpQx5,Restaurant,Restaurant,4.0,295,0.55,Low Priority
+378,India,Hyderabad,WHITE CARNATIONS HOTELS,7042424242,https://maps.app.goo.gl/aUby6kpG99ijnAVy5,Hotel,Hotel,3.8,42,0.55,Low Priority
+379,India,Hyderabad,Apnaghar,9032061697,https://maps.app.goo.gl/FY36spts8Zyvz4Ua8,Hotel,Hotel,4.0,28,0.55,Low Priority
+380,India,Hyderabad,Gol gappe Grove,9666940115,https://maps.app.goo.gl/Ao2GRB6kbpjMUmeE9,Restaurant,Restaurant,5.0,8,0.55,Low Priority
+381,India,Hyderabad,SRI SSB LUXURY PG HOSTEL,8971413316,https://maps.app.goo.gl/KLYhTsQjeiMCK85B7,Hotel,Hotel,4.0,184,0.55,Low Priority
+382,India,Hyderabad,Chaluvadi PG,6303608097,https://maps.app.goo.gl/M9hMeWYKe39LKmRB7,Hotel,Hotel,4.1,118,0.55,Low Priority
+383,India,Hyderabad,SP BAKERS,9912559911,https://maps.app.goo.gl/jPpRhoXMh6xHp7n97,Cafe,Restaurant,4.4,45,0.55,Low Priority
+384,India,Hyderabad,Spice Kitchen Restaurant,8465899899,https://maps.app.goo.gl/EW71PSwJNbrDApTQ9,Restaurant,Restaurant,4.3,160,0.55,Low Priority
+385,India,Hyderabad,Shasha Shandaar Shawarma,9032473300,https://maps.app.goo.gl/t9K3N1y8NNxEyiSr9,Restaurant,Restaurant,2.4,30,0.55,Low Priority
+386,India,Hyderabad,Sri Lakshmi Prasanna PG & Womens Hostel,7659941288,https://maps.app.goo.gl/Vdma48fkFkJuS9sN7,Hotel,Hotel,4.3,51,0.55,Low Priority
+387,India,Hyderabad,Victoria Fast Food,8007452222,https://maps.app.goo.gl/GddghNTK2YkfFhEj7,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+388,India,Hyderabad,Hotel Comfort Residency Hyderabad,6281501943,https://maps.app.goo.gl/nX6jkiFPKSRaVyWj6,Restaurant,Restaurant,4.9,9,0.55,Low Priority
+389,India,Hyderabad,Haleeb Tea & Bakers,6301499592,https://maps.app.goo.gl/uD8gnLP8nEDEd2y9A,Cafe,Restaurant,5.0,7,0.55,Low Priority
+390,India,Hyderabad,Shahjahan Biryani,8328633435,https://maps.app.goo.gl/mQRnLDRWnppv5Ure7,Restaurant,Restaurant,4.2,254,0.55,Low Priority
+391,India,Hyderabad,Nestlife Coliving Men & Women PG,8341035059,https://maps.app.goo.gl/FsY2s2afH4jDKBWU9,Hotel,Hotel,5.0,92,0.55,Low Priority
+392,India,Hyderabad,Foodstep,8775465779,https://maps.app.goo.gl/WkzvEhhLVGFWe3ZL7,Restaurant,Restaurant,4.1,24,0.55,Low Priority
+393,India,Hyderabad,My Friend Irani Tea Shop Centre,9666096843,https://maps.app.goo.gl/b1A8Y91TNmgGQMdK7,Restaurant,Restaurant,4.0,81,0.55,Low Priority
+394,India,Hyderabad,MOJO Pizza - 2X Toppings,8068172526,https://maps.app.goo.gl/XQzXLGEiEm7U2vWP6,Restaurant,Restaurant,4.8,704,0.55,Low Priority
+395,India,Hyderabad,Shivzz Kitchen,9121197874,https://maps.app.goo.gl/wqmmzrE34oP2WCWk7,Restaurant,Restaurant,4.6,74,0.55,Low Priority
+396,India,Hyderabad,Vishal women’s & Mens Co-Living Pg,9579385029,https://maps.app.goo.gl/s3zuAqjDSBfqBaNi8,Hotel,Hotel,5.0,12,0.55,Low Priority
+397,India,Hyderabad,Sri Sai Balaji Hot Chips,9843777912,https://maps.app.goo.gl/zH9ukSEYS5uKX1N89,Cafe,Restaurant,3.6,21,0.55,Low Priority
+398,India,Hyderabad,V Check Inn - Financial District,7042424242,https://maps.app.goo.gl/MU9NKeSZYYUdDJii7,Hotel,Hotel,4.8,144,0.55,Low Priority
+399,India,Hyderabad,Truly punjabi,9154628110,https://maps.app.goo.gl/xKRsW2RFswPyb5GF8,Restaurant,Restaurant,4.5,86,0.55,Low Priority
+400,India,Hyderabad,Cloud Kitchen,9154628110,https://maps.app.goo.gl/wyf2Bxm94Qa8FoDk9,Restaurant,Restaurant,3.5,4,0.55,Low Priority
+401,India,Hyderabad,Hotel Kanha Avenue,9912500053,https://maps.app.goo.gl/ftV2zYCK2yeMD9ZV8,Hotel,Hotel,4.9,96,0.55,Low Priority
+402,USA,Chicago,La Puerta Negra Catina Grill.,13129189047,https://maps.app.goo.gl/31efXg42bWEFEMbi7,Restaurant,Restaurant,4.0,12,0.55,Low Priority
+403,USA,Chicago,Siam Pasta,17732740579,https://maps.app.goo.gl/QwK34U7kiVQxp8UD7,Restaurant,Restaurant,4.3,234,0.55,Low Priority
+404,USA,Chicago,Bina's Place,17738407999,https://maps.app.goo.gl/fLvysv3MZt6juMrw7,Restaurant,Restaurant,4.8,238,0.55,Low Priority
+405,USA,Chicago,Candlelite Chicago,17734650087,https://maps.app.goo.gl/Y5YV9boPfT3U18896,Restaurant,Restaurant,4.4,862,0.55,Low Priority
+406,USA,Chicago,El Rey del Taco y sus Mariscos,17732749004,https://maps.app.goo.gl/BJz711i1GCeWcf6u5,Restaurant,Restaurant,4.1,718,0.55,Low Priority
+407,India,Hyderabad,Chai Bestea Cafe & Restaurant,9676829211,https://maps.app.goo.gl/dRVwVDFH83rFCyrk7,Restaurant,Restaurant,4.2,67,0.55,Low Priority
+408,India,Hyderabad,Asian Living,8886567755,https://maps.app.goo.gl/YYHDqdzJs5yLnB5b7,Hotel,Hotel,4.6,189,0.55,Low Priority
+409,India,Hyderabad,Food 4 Fitness,7675052070,https://maps.app.goo.gl/zda3UsPDN45beT5n7,Restaurant,Restaurant,5.0,22,0.55,Low Priority
+410,India,Hyderabad,Break & Chill Snooker Lounge,6309869096,https://maps.app.goo.gl/5dRPTpKcBVg6EiKC8,Restaurant,Restaurant,5.0,89,0.55,Low Priority
+411,India,Hyderabad,Asian Buzz,9859395959,https://maps.app.goo.gl/p2ueq72yihpgFMbK6,Hotel,Hotel,4.7,27,0.55,Low Priority
+412,India,Hyderabad,Full To Brim Lounge Bar and Kitchen,8186996789,https://maps.app.goo.gl/3hDA7Q3nRV8AGAA16,Restaurant,Restaurant,4.3,431,0.55,Low Priority
+413,India,Hyderabad,Deccan Chai,8978620087,https://maps.app.goo.gl/wAwHjiyeoZLWaS6S9,Cafe,Restaurant,0.0,0,0.55,Low Priority
+414,India,Hyderabad,"Potful Biryani, Gopanpally",9663987450,https://maps.app.goo.gl/VmCsUZHnP1qeQ4h98,Restaurant,Restaurant,4.0,251,0.55,Low Priority
+415,India,Hyderabad,Nice Kebab House,9398968061,https://maps.app.goo.gl/gHE1RtK3tEoGht217,Restaurant,Restaurant,2.9,11,0.55,Low Priority
+416,India,Hyderabad,Hariyana special jalebi samosa,7877998785,https://maps.app.goo.gl/5RVmR7cKNSCxwsz86,Restaurant,Restaurant,4.4,5,0.55,Low Priority
+417,India,Hyderabad,S.L.N. TIFFINS & MEALS,9849351314,https://maps.app.goo.gl/y7J3xui5R4wEKEAB8,Restaurant,Restaurant,4.0,13,0.55,Low Priority
+418,India,Hyderabad,Arjit Fast Food,6303146596,https://maps.app.goo.gl/PnwAmQA8qdr4nLxdA,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+419,India,Hyderabad,Madina Lazeez Kalyani Biryani restaurant,6305573274,https://maps.app.goo.gl/hpswBU72CV77rchE6,Restaurant,Restaurant,4.1,146,0.55,Low Priority
+420,India,Hyderabad,UME RESTAURANT,9989947707,https://maps.app.goo.gl/DyS1oYZGPKvjQec68,Restaurant,Restaurant,1.6,7,0.55,Low Priority
+421,India,Hyderabad,Shiv Santosh Family Dhaba,9000258735,https://maps.app.goo.gl/9gpfLNqpc2oXJ2FZ8,Restaurant,Restaurant,4.6,523,0.55,Low Priority
+422,India,Hyderabad,Theth Masala Restaurant,9000330004,https://maps.app.goo.gl/rmbfEvQaWJ6ciRFN6,Restaurant,Restaurant,4.0,2556,0.55,Low Priority
+423,India,Hyderabad,The Kulcha Kulture,9030000622,https://maps.app.goo.gl/h3Q8CxioHawa8UNq5,Restaurant,Restaurant,3.9,109,0.55,Low Priority
+424,India,Hyderabad,Cane Sips,8074414484,https://maps.app.goo.gl/xnZ4wTzmXZKEpGpL9,Cafe,Restaurant,5.0,3,0.55,Low Priority
+425,India,Hyderabad,MRCB Biryani Factory,8464957587,https://maps.app.goo.gl/mCWU1tBMSYP29yTQ9,Restaurant,Restaurant,3.6,340,0.55,Low Priority
+426,India,Hyderabad,Romo's - Rolls & Momos,9994144800,https://maps.app.goo.gl/xAdmmHYDCLB1XPjJ9,Restaurant,Restaurant,4.3,50,0.55,Low Priority
+427,India,Hyderabad,Mohammedia Shawarma Kabab's,9848109209,https://maps.app.goo.gl/GHubvbP3fHFsdDJF7,Restaurant,Restaurant,3.5,29,0.55,Low Priority
+428,India,Hyderabad,SnakChat,6303832493,https://maps.app.goo.gl/GARyroQASh32Ujwf7,Restaurant,Restaurant,4.7,26,0.55,Low Priority
+429,India,Hyderabad,The Friger Co,9398049782,https://maps.app.goo.gl/VGWLyBumuyVGyLJY9,Restaurant,Restaurant,4.6,12,0.55,Low Priority
+430,India,Hyderabad,C/o Godavari,7981911516,https://maps.app.goo.gl/UhdRKerNeLhTjMpW8,Restaurant,Restaurant,4.3,43,0.55,Low Priority
+431,India,Hyderabad,Pakodi Harbour,7064250642,https://maps.app.goo.gl/3QY92wR8EV9CK2Ku5,Restaurant,Restaurant,4.9,207,0.55,Low Priority
+432,USA,Chicago,Taco Pros - Rogers Park,18479050241,https://maps.app.goo.gl/b7XvLuEdgm7cHjMJ9,Restaurant,Restaurant,4.6,265,0.55,Low Priority
+433,USA,Chicago,Tasty Sub,17733814600,https://maps.app.goo.gl/isN2vWtkEGtf28sg8,Restaurant,Restaurant,4.1,465,0.55,Low Priority
+434,USA,Chicago,Popeyes Louisiana Kitchen,12242856668,https://maps.app.goo.gl/GS4VutR1ydqy3ACAA,Restaurant,Restaurant,2.7,1290,0.55,Low Priority
+435,USA,Chicago,Sweet Temptations Bake Shop,18478596392,https://maps.app.goo.gl/AGaKXbL8gt7XevBu6,Cafe,Restaurant,4.6,231,0.55,Low Priority
+436,USA,Chicago,Taste of Jamaica Evanston,12243072993,https://maps.app.goo.gl/fPnmqSfQBFEms7xX9,Restaurant,Restaurant,4.2,120,0.55,Low Priority
+437,India,Hyderabad,Krishna Family Dhaba,8639296836,https://maps.app.goo.gl/f7ufdwNPdBoJTrDAA,Restaurant,Restaurant,4.1,73,0.55,Low Priority
+438,India,Hyderabad,Potli Masala,9748302032,https://maps.app.goo.gl/RcTR2snrgpj8b5396,Restaurant,Restaurant,4.9,25,0.55,Low Priority
+439,India,Hyderabad,CNR Cake Studio | Bakery and Cake Shop in Gachibowli,9704154767,https://maps.app.goo.gl/FtjeNqUdDpa5xXhw6,Cafe,Restaurant,5.0,115,0.55,Low Priority
+440,India,Hyderabad,Gourmet Club Cloud Kitchen,9059976690,https://maps.app.goo.gl/fRVa1dYZXkWreGRN9,Restaurant,Restaurant,5.0,15,0.55,Low Priority
+441,India,Hyderabad,Moi Kitchen,7002634002,https://maps.app.goo.gl/JsAgfUqtkyZCB7xX6,Restaurant,Restaurant,4.9,14,0.55,Low Priority
+442,India,Hyderabad,Cooker Pulao By Raaz,8019069607,https://maps.app.goo.gl/fQUEVkKw838h6LZK6,Restaurant,Restaurant,4.3,75,0.55,Low Priority
+443,India,Hyderabad,PAKKARI AZIMODDIN,7997887551,https://maps.app.goo.gl/9XwXSuo2p77KCHb46,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+444,India,Hyderabad,SRI LAKSHMI FOOD COURT,8501824362,https://maps.app.goo.gl/9x3MXGeZEWdS3bkh7,Restaurant,Restaurant,4.6,17,0.55,Low Priority
+445,India,Hyderabad,Radhika Fast Food and Hotels,6303865827,https://maps.app.goo.gl/aJjGKDmX2PE1G1rd8,Restaurant,Restaurant,5.0,16,0.55,Low Priority
+446,India,Hyderabad,Red bucket biryani gopanpalli,7842547809,https://maps.app.goo.gl/oxXgQQQc6TWBepeW8,Restaurant,Restaurant,3.2,13,0.55,Low Priority
+447,India,Hyderabad,MOJO Pizza - 2X Toppings.,8068172526,https://maps.app.goo.gl/PShJKnYwXjx4jx9N8,Restaurant,Restaurant,4.6,167,0.55,Low Priority
+448,India,Hyderabad,BAE MOMOS,8435055408,https://maps.app.goo.gl/a11uEdaCqAs25mPaA,Restaurant,Restaurant,3.7,3,0.55,Low Priority
+449,India,Hyderabad,ANDHRA RUCHULU,9177781663,https://maps.app.goo.gl/DoXqWgJu4YZ6w1yc9,Restaurant,Restaurant,5.0,3,0.55,Low Priority
+450,India,Hyderabad,Levanto Kitchen,8897889354,https://maps.app.goo.gl/uL4axdM1pC6azowWA,Restaurant,Restaurant,4.0,13,0.55,Low Priority
+451,India,Hyderabad,Malabar Kitchen,9391397161,https://maps.app.goo.gl/khuJ2Ym37QbyHvtD6,Restaurant,Restaurant,4.1,1402,0.55,Low Priority
+452,India,Hyderabad,DELHI 39 RESTAURANT (Pure Veg),9515525952,https://maps.app.goo.gl/UAq5vYYo59SicQT1A,Restaurant,Restaurant,4.2,702,0.55,Low Priority
+453,India,Hyderabad,Biryani Leaf,6309124848,https://maps.app.goo.gl/QeVmXvjt3ydQdacC8,Restaurant,Restaurant,3.7,283,0.55,Low Priority
+454,India,Hyderabad,Vijayawada CATERING VEG & NONVEG,9000012904,https://maps.app.goo.gl/Hb8QgVEimDKKvpRw9,Restaurant,Restaurant,4.8,4,0.55,Low Priority
+455,India,Hyderabad,Mana Cafe Brewing dakshina stories,8099459676,https://maps.app.goo.gl/fmpB9ou6rTr8TJoD6,Restaurant,Restaurant,2.8,14,0.55,Low Priority
+456,India,Hyderabad,Hare Krishna Chaat Bhandar,9502051663,https://maps.app.goo.gl/CvcyhzonfzLp6wjt9,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+457,India,Hyderabad,Deccan Dose,9391134066,https://maps.app.goo.gl/AyUgSNVPBLCzxkbY9,Restaurant,Restaurant,3.0,1,0.55,Low Priority
+458,India,Hyderabad,Usta Döner,9963790683,https://maps.app.goo.gl/VEoB3mD8QsMYB9CF8,Restaurant,Restaurant,4.8,6,0.55,Low Priority
+459,India,Hyderabad,Green leaf restaurant,8885723333,https://maps.app.goo.gl/VkiCFo87ZJ8ftpC4A,Restaurant,Restaurant,4.0,113,0.55,Low Priority
+460,India,Hyderabad,CRISPY DAYS,9059054656,https://maps.app.goo.gl/4hoei9t2KpNF1aM76,Cafe,Restaurant,4.9,14,0.55,Low Priority
+461,India,Hyderabad,SRI ANNA PURNA BHAVAN DINING AND CORPORATE CATERING,9848989399,https://maps.app.goo.gl/AfzkPzEAHq8yPcJ57,Restaurant,Restaurant,5.0,8,0.55,Low Priority
+462,USA,Chicago,The North Shore Pastry Shop,13126269372,https://maps.app.goo.gl/zb2bPHMjUVtpB1zaA,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+463,USA,Chicago,Zalman's Hot Dogs,17736810578,https://maps.app.goo.gl/i4zadc7xzsmyF5gF8,Restaurant,Restaurant,4.7,157,0.55,Low Priority
+464,USA,Chicago,Al Safa Mandi House,17736541664,https://maps.app.goo.gl/dWbaMgBhEANAwhkY8,Restaurant,Restaurant,4.7,2211,0.55,Low Priority
+465,USA,Chicago,LongHorn Steakhouse,18476741673,https://maps.app.goo.gl/ho9bdavxKHE5cevaA,Restaurant,Restaurant,4.4,2857,0.55,Low Priority
+466,USA,Chicago,Jollibee,18476743900,https://maps.app.goo.gl/yXU5HamjNe35bJh9A,Restaurant,Restaurant,4.0,3017,0.55,Low Priority
+467,India,Hyderabad,Shree Krishna,8309069049,https://maps.app.goo.gl/8ZUH9Hz2y9W2ncSo6,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+468,India,Hyderabad,THUKARAM,8074428621,https://maps.app.goo.gl/sbeT6b9rpzFYNDMV9,Restaurant,Restaurant,3.7,3,0.55,Low Priority
+469,India,Hyderabad,ANL Akshara Meals,9848795334,https://maps.app.goo.gl/88copwyLfHxm886HA,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+470,India,Hyderabad,ESHIKA FOOD STALL,9704426012,https://maps.app.goo.gl/gvKgdU8MUNcUrCcb8,Restaurant,Restaurant,5.0,2,0.55,Low Priority
+471,India,Hyderabad,Tea Time Vattinagulapalle,9048675557,https://maps.app.goo.gl/RvWXMvBxSRRQoBT69,Restaurant,Restaurant,4.4,27,0.55,Low Priority
+472,India,Hyderabad,Indrajeet fast food centre,8228075309,https://maps.app.goo.gl/ARLNhHrzZF1sdhAR7,Restaurant,Restaurant,4.1,9,0.55,Low Priority
+473,India,Hyderabad,Tea moments,9160302020,https://maps.app.goo.gl/BhH8GHTtB8KnbkR19,Cafe,Restaurant,3.7,3,0.55,Low Priority
+474,India,Hyderabad,Ivan Restaurant,8815697891,https://maps.app.goo.gl/wiqHGvyaF4asG4sp8,Restaurant,Restaurant,5.0,5,0.55,Low Priority
+475,India,Hyderabad,BALAJI JODHPUR SWEET HOUSE,9951829749,https://maps.app.goo.gl/j9uPC3LUFK1ghvuE6,Cafe,Restaurant,1.0,1,0.55,Low Priority
+476,India,Hyderabad,SHREE BALAJI MITHAI BHANDAr,6303648816,https://maps.app.goo.gl/BySFKvdWF5zseyVw6,Cafe,Restaurant,4.2,13,0.55,Low Priority
+477,India,Hyderabad,Sri Mallikarjuna Hotel.,8247722828,https://maps.app.goo.gl/aCREjP8HPoZr1oxR9,Restaurant,Restaurant,5.0,4,0.55,Low Priority
+478,India,Hyderabad,HANUMAN KIRANA,8247706350,https://maps.app.goo.gl/Poo8EhkEdXrwN5wx8,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+479,India,Hyderabad,Srinu Naik Tea Point,8106202936,https://maps.app.goo.gl/dY5eqhenn7v1jfRg9,Restaurant,Restaurant,5.0,2,0.55,Low Priority
+480,India,Hyderabad,Tejaswani Tea Point,9440656851,https://maps.app.goo.gl/LdFHSi2CsdFWapMZ8,Restaurant,Restaurant,4.2,5,0.55,Low Priority
+481,India,Hyderabad,Khanapur Tea point,9447968842,https://maps.app.goo.gl/LfNf3BAFM5DsYQYn6,Cafe,Restaurant,3.3,4,0.55,Low Priority
+482,India,Hyderabad,RTR rasugulla Bhandar,9390423013,https://maps.app.goo.gl/Xf1RuTHcRS9pzJKm7,Restaurant,Restaurant,1.0,1,0.55,Low Priority
+483,India,Hyderabad,Chinese street,9963155497,https://maps.app.goo.gl/6JEFQifnLNnzxPvu5,Restaurant,Restaurant,5.0,17,0.55,Low Priority
+484,India,Hyderabad,Hawtea,8143680079,https://maps.app.goo.gl/rmNA7YkNzVwDx2jY8,Cafe,Restaurant,4.1,1532,0.55,Low Priority
+485,India,Hyderabad,Cafe Jo Z,7670973648,https://maps.app.goo.gl/bMYWW3AkpheNVD869,Cafe,Restaurant,4.6,155,0.55,Low Priority
+486,India,Hyderabad,Cafe Chai Chaska,7205743099,https://maps.app.goo.gl/4FdXyotQjeWQHWGb6,Cafe,Restaurant,4.5,142,0.55,Low Priority
+487,India,Hyderabad,Hotel EVA,9676601888,https://maps.app.goo.gl/PKrTQqcQT7BW3gma6,Hotel,Hotel,4.7,38,0.55,Low Priority
+488,India,Hyderabad,Nisar cafe and restaurant,6300297094,https://maps.app.goo.gl/CRhg8g4A8eYQK7UJ9,Restaurant,Restaurant,3.8,21,0.55,Low Priority
+489,India,Hyderabad,Butterfly Restaurant,9989165909,https://maps.app.goo.gl/jcmzevMqBEvGK7j97,Restaurant,Restaurant,4.7,327,0.55,Low Priority
+490,India,Hyderabad,NOOR BAKERY,9247716811,https://maps.app.goo.gl/MEkRbPUHaZbPfxp38,Restaurant,Restaurant,2.3,3,0.55,Low Priority
+491,India,Hyderabad,fiflarecafe,9652104825,https://maps.app.goo.gl/wbbLMiD4zGGGKSjj6,Cafe,Restaurant,5.0,6,0.55,Low Priority
+492,USA,Chicago,Wing Snob,12244702347,https://maps.app.goo.gl/s8JSprMNgjrzbHQJ6,Restaurant,Restaurant,4.4,39,0.55,Low Priority
+493,USA,Chicago,Smoothie King,12242518523,https://maps.app.goo.gl/hivknNdEt5LuU4eY6,Restaurant,Restaurant,3.8,245,0.55,Low Priority
+494,USA,Chicago,B'z Sports Bar & Grill,17738404194,https://maps.app.goo.gl/VTa9VAsPXM2LB9C4A,Restaurant,Restaurant,4.2,222,0.55,Low Priority
+495,USA,Chicago,Maxwell Street Express,17739415857,https://maps.app.goo.gl/DaQxH8QCobD8pK2i6,Restaurant,Restaurant,4.0,1143,0.55,Low Priority
+496,USA,Chicago,Haraz Coffee House,12242517488,https://maps.app.goo.gl/U6wJW8im74n2RPsr7,Restaurant,Restaurant,4.7,113,0.55,Low Priority
+497,India,Hyderabad,Màre Coffee House,9989988847,https://maps.app.goo.gl/VqJCwAHfHJsFiBuF6,Cafe,Restaurant,4.9,20,0.55,Low Priority
+498,India,Hyderabad,Krema Cafe,9866064114,https://maps.app.goo.gl/2MQkhT1TiQqmnWHp7,Cafe,Restaurant,4.5,337,0.55,Low Priority
+499,India,Hyderabad,Meher Gardens,9849666671,https://maps.app.goo.gl/PPJruD7NkV2UKG4v6,Hotel,Hotel,3.8,223,0.55,Low Priority
+500,India,Hyderabad,HIVA dining,9700998299,https://maps.app.goo.gl/Tn4SwUnppCqm1EEs9,Restaurant,Restaurant,4.4,914,0.55,Low Priority
+501,India,Hyderabad,B R Food COURT,9557273648,https://maps.app.goo.gl/rt75Fa8XjkLTugUi8,Restaurant,Restaurant,2.5,2,0.55,Low Priority
+502,India,Hyderabad,M Bharat Singh,9948943603,https://maps.app.goo.gl/q6hwJGbCNR7wf5gf6,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+503,India,Hyderabad,CHATURTHI MEALS AND SNACKS.,8121793659,https://maps.app.goo.gl/ru9ij6hNE8awGpbY9,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+504,India,Hyderabad,Sri Krishna Tiffin & Fast Food Center,9666979987,https://maps.app.goo.gl/o5YFZnnvTVz1zzeV7,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+505,India,Hyderabad,SHANVI RESTAURANT,9692142363,https://maps.app.goo.gl/aqTKs8ewuyvjUeTD7,Restaurant,Restaurant,1.0,1,0.55,Low Priority
+506,India,Hyderabad,ROAST & KRUNCH CAFE,8688895029,https://maps.app.goo.gl/EeCJ8uTDNJQhZFcs7,Cafe,Restaurant,4.1,179,0.55,Low Priority
+507,India,Hyderabad,tea house,9701007333,https://maps.app.goo.gl/mpy2JD5JZMsAZUCv5,Restaurant,Restaurant,4.1,95,0.55,Low Priority
+508,India,Hyderabad,FF Family Farm,8978012220,https://maps.app.goo.gl/Xbgv8HVPQQsHmfbu9,Hotel,Hotel,4.8,20,0.55,Low Priority
+509,India,Hyderabad,Thanvi Snacks point,9014097770,https://maps.app.goo.gl/HqCNDGbvgvhvWQqVA,Restaurant,Restaurant,5.0,5,0.55,Low Priority
+510,India,Hyderabad,Bajrang Bala Ji Sweets House,6302823803,https://maps.app.goo.gl/nP9mTS53CCUpwHUS8,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+511,India,Hyderabad,Rajahmundry vaari vindhu bhojanam,8333073149,https://maps.app.goo.gl/3w65RBnmVpE9pZB69,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+512,India,Hyderabad,Godavaris Fresh And Tasty,7842276788,https://maps.app.goo.gl/uiEGYMYiyJuE2eRT7,Restaurant,Restaurant,4.4,18,0.55,Low Priority
+513,India,Hyderabad,Mysa cafe restaurant,7997207207,https://maps.app.goo.gl/snZYNq3Bzbc9vnf36,Restaurant,Restaurant,4.3,82,0.55,Low Priority
+514,India,Hyderabad,Bites & Beans,7981911866,https://maps.app.goo.gl/CH2oieTDdJj7a7oz7,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+515,India,Hyderabad,"La Pino'z Pizza, RC Puram",7013612871,https://maps.app.goo.gl/qgyyTdsXnnkV2Qpo9,Restaurant,Restaurant,4.4,206,0.55,Low Priority
+516,India,Hyderabad,Zomoz - The Momo Company,8501059146,https://maps.app.goo.gl/zjL7v6qBbgNgWCmL7,Restaurant,Restaurant,4.1,22,0.55,Low Priority
+517,India,Hyderabad,Babai- The Restaurant,7982655973,https://maps.app.goo.gl/VgsskzM3PXWoVADr7,Restaurant,Restaurant,5.0,29,0.55,Low Priority
+518,India,Hyderabad,Sai Shiva Tiffin and Meals,9989521869,https://maps.app.goo.gl/4oanrYQABQZgPEEX6,Restaurant,Restaurant,4.2,912,0.55,Low Priority
+519,India,Hyderabad,Pandem Punju Restaurant,7799642345,https://maps.app.goo.gl/ojFKXKwmSBZr1tkq5,Restaurant,Restaurant,4.1,244,0.55,Low Priority
+520,India,Hyderabad,RMS GRANDS (LUXURY ROOMS)AC/NON AC,4048387426,https://maps.app.goo.gl/DF3mtjdW9mewDw4XA,Hotel,Hotel,4.7,47,0.55,Low Priority
+521,India,Hyderabad,Andhra Gongura & Telangana Kodi Kura Restaurant,9100385542,https://maps.app.goo.gl/XqcQbvYvRAxyT1AC8,Restaurant,Restaurant,1.4,9,0.55,Low Priority
+522,USA,Chicago,Holy Buckets Halal Chicken & Pizza,17089314659,https://maps.app.goo.gl/tmouK2c8mvs1DTTb9,Restaurant,Restaurant,3.6,24,0.55,Low Priority
+523,USA,Chicago,Kneads & Wants Artisan Bakery and Cafe,12244706970,https://maps.app.goo.gl/tepDMjBRMVC3BudD6,Cafe,Restaurant,4.7,220,0.55,Low Priority
+524,USA,Chicago,Five Guys,18476740074,https://maps.app.goo.gl/z8c2UbDmFznEiZoGA,Restaurant,Restaurant,4.2,875,0.55,Low Priority
+525,USA,Chicago,Red Lobster,18476740238,https://maps.app.goo.gl/Af61tCNePYekZAXx6,Restaurant,Restaurant,4.4,3243,0.55,Low Priority
+526,USA,Chicago,Drip Society - Cafe & Halal Eatery,12244706611,https://maps.app.goo.gl/JSwnjMGVCzTKQX517,Cafe,Restaurant,0.0,0,0.55,Low Priority
+527,India,Hyderabad,Famous Fast Food,9963379050,https://maps.app.goo.gl/YG4bNpb7wiAPvUzq7,Restaurant,Restaurant,3.1,13,0.55,Low Priority
+528,India,Hyderabad,FAROOQ PAN SHOP,8096608609,https://maps.app.goo.gl/1LzgeX2WZ34uXUpB7,Cafe,Restaurant,4.2,9,0.55,Low Priority
+529,India,Hyderabad,"Arabian King Mandi",7386659780,https://maps.app.goo.gl/mQ8ivZTkh2BiJuJM9,Restaurant,Restaurant,3.7,625,0.55,Low Priority
+530,India,Hyderabad,ARABIAN KNIGHTS SHAWARMA,9010879992,https://maps.app.goo.gl/xdsf3roG1tchL8Jx5,Restaurant,Restaurant,3.6,135,0.55,Low Priority
+531,India,Hyderabad,Chicken Pakodi Golden Bites Time,6300228848,https://maps.app.goo.gl/U36jqBPo594TQSNE9,Restaurant,Restaurant,4.5,6,0.55,Low Priority
+532,India,Hyderabad,Pizza Shop,8555863395,https://maps.app.goo.gl/GRJ4UL7gxgqnHktQ7,Restaurant,Restaurant,4.3,42,0.55,Low Priority
+533,India,Hyderabad,THE SPOT INDO CHINESE KITCHEN,7075319568,https://maps.app.goo.gl/bt4FaregRbHqKHha8,Restaurant,Restaurant,4.8,22,0.55,Low Priority
+534,India,Hyderabad,Hygiene Automatic Panipuri&Chaat,8555800897,https://maps.app.goo.gl/BpNpSN489cGyd3Dp6,Restaurant,Restaurant,4.8,33,0.55,Low Priority
+535,India,Hyderabad,Raja bakers,8096542105,https://maps.app.goo.gl/XAnkYBbRkFYm2mFMA,Cafe,Restaurant,3.8,124,0.55,Low Priority
+536,India,Hyderabad,BBR HOTEL,8121368585,https://maps.app.goo.gl/P3ddkj1hD6fLTm8WA,Restaurant,Restaurant,5.0,3,0.55,Low Priority
+537,India,Hyderabad,Durga Curry Point,9989068115,https://maps.app.goo.gl/P6AEenYCYWsvgRb88,Cafe,Restaurant,4.0,1,0.55,Low Priority
+538,India,Hyderabad,My Home Hyderabad Dum Biryani,8142225747,https://maps.app.goo.gl/CCdZbUm3Z5UxHiLK9,Restaurant,Restaurant,4.0,55,0.55,Low Priority
+539,India,Hyderabad,Mallikarjuna Mills Food,6281549843,https://maps.app.goo.gl/EpqbxXxFFczVyoAz6,Restaurant,Restaurant,5.0,4,0.55,Low Priority
+540,India,Hyderabad,SHOYEB HOT CHIPS,7985978502,https://maps.app.goo.gl/zBcWMJJAmaNYuX4y7,Cafe,Restaurant,4.7,6,0.55,Low Priority
+541,India,Hyderabad,Dasu Tiffin Center,7386192376,https://maps.app.goo.gl/6p3ba1PQ7pLcy5ni6,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+542,India,Hyderabad,JBS FOOD COURT BRANCH 2,9182913230,https://maps.app.goo.gl/tgstdWF8hmS1zooH7,Restaurant,Restaurant,4.2,5,0.55,Low Priority
+543,India,Hyderabad,Navya Sree Curries & Tiffin Center,9347396286,https://maps.app.goo.gl/RfN5JxH2u6ifTjcw7,Restaurant,Restaurant,1.0,2,0.55,Low Priority
+544,India,Hyderabad,CHAI CLUB,7660999822,https://maps.app.goo.gl/U3hioNsVSZ9NPkts6,Restaurant,Restaurant,4.2,23,0.55,Low Priority
+545,India,Hyderabad,Sree Sarayu Curry Point,7861811395,https://maps.app.goo.gl/DbR5AdK6VBESLdgs7,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+546,India,Hyderabad,District 2nd Bites & Brews,8639641452,https://maps.app.goo.gl/t2MtyrazddSZmDpY6,Restaurant,Restaurant,4.8,50,0.55,Low Priority
+547,India,Hyderabad,SHARAVANA ENTERPRISES,7207357131,https://maps.app.goo.gl/4eTW19AqsFgr99TZ9,Restaurant,Restaurant,5.0,1,0.55,Low Priority
+548,India,Hyderabad,Kamadhenu Tiffin Centre,9491177488,https://maps.app.goo.gl/pGvL9WMBj2axm7nTA,Restaurant,Restaurant,5.0,2,0.55,Low Priority
+549,India,Hyderabad,Chai Duniya,9963560906,https://maps.app.goo.gl/EwZf1zRaH1mr7YRz6,Cafe,Restaurant,0.0,0,0.55,Low Priority
+550,India,Hyderabad,Silver Bawarchi Multi cuisine Restaurant & Bakers,8886886635,https://maps.app.goo.gl/geYE3eQVuoZZFR6X6,Restaurant,Restaurant,3.7,546,0.55,Low Priority
+551,USA,Chicago,Mela - Modern Indian Kitchen,12246167825,https://maps.app.goo.gl/WWS1PNpGndqvCZaLA,Restaurant,Restaurant,4.9,724,0.55,Low Priority
+552,USA,Chicago,Einstein Bros. Bagels,13123465110,https://maps.app.goo.gl/YiUeh1225V76W95g7,Restaurant,Restaurant,4.1,266,0.55,Low Priority
+553,USA,Chicago,Arby's,13123451771,https://maps.app.goo.gl/gzhGpM1VmD2aqxNGA,Restaurant,Restaurant,4.1,295,0.55,Low Priority
+554,USA,Chicago,Chipotle Mexican Grill,13129770506,https://maps.app.goo.gl/xVLeMMsTBbGFd6qQA,Restaurant,Restaurant,3.9,308,0.55,Low Priority
+555,USA,Chicago,La Cocina,13123461638,https://maps.app.goo.gl/oqndErkvMkcKqyDf8,Restaurant,Restaurant,4.1,314,0.55,Low Priority
+556,India,Hyderabad,Durga Curry's Point,9346953644,https://maps.app.goo.gl/Kgvaa2RWFUW5dJN87,Restaurant,Restaurant,4.7,3,0.55,Low Priority
+557,India,Hyderabad,Sri Ketaki sangameshwara agency kwality walls,8143999911,https://maps.app.goo.gl/QfcEyQr4iVF2QWGk7,Cafe,Restaurant,5.0,9,0.55,Low Priority
+558,India,Hyderabad,Vikas Kitchen,9347008822,https://maps.app.goo.gl/H1zJ3Mq2Xt4Jtwjv6,Restaurant,Restaurant,4.6,24,0.55,Low Priority
+559,India,Hyderabad,Sri L.V. Bangalore Iyengar Bakery,9701237019,https://maps.app.goo.gl/txhkPwppJqMxQ12q7,Cafe,Restaurant,4.0,531,0.55,Low Priority
+560,India,Hyderabad,JBS BRANCH 1,9059828230,https://maps.app.goo.gl/wvunacGBnsMUfcu67,Restaurant,Restaurant,4.3,74,0.55,Low Priority
+561,India,Hyderabad,MS BIRYANI AND CURRY POINT,9866894978,https://maps.app.goo.gl/UqZSkpbyvMJNkCjH6,Restaurant,Restaurant,4.0,4,0.55,Low Priority
+562,India,Hyderabad,Manikanta Brahmana Vantillu,9885947555,https://maps.app.goo.gl/CfXLyRXpYnPJMW73A,Restaurant,Restaurant,5.0,4,0.55,Low Priority
+563,India,Hyderabad,T Reddy karam Dosa,6281716519,https://maps.app.goo.gl/ZmaHhfJYf8LENqrt6,Restaurant,Restaurant,3.8,4,0.55,Low Priority
+564,India,Hyderabad,"Raja pandaricha chai",8008982084,https://maps.app.goo.gl/8XLzK4Ht375ZJkXA9,Cafe,Restaurant,5.0,3,0.55,Low Priority
+565,India,Hyderabad,MFC FRIED chicken,8500030850,https://maps.app.goo.gl/v6sD41ii9FF4zLhd6,Restaurant,Restaurant,5.0,7,0.55,Low Priority
+566,India,Hyderabad,STAR BBQ'ue BEERAMGUDA,9573027755,https://maps.app.goo.gl/BokXGA1wHMWiQBJy8,Restaurant,Restaurant,4.8,66,0.55,Low Priority
+567,India,Hyderabad,Leon's Burgers & Wings RC Puram,9000068633,https://maps.app.goo.gl/mz43w8tM7Fz8dyDB8,Restaurant,Restaurant,4.8,2536,0.55,Low Priority
+568,India,Hyderabad,Qucumbers - Restaurant | Cafe,9100586994,https://maps.app.goo.gl/1p33tkiG51LpBi1UA,Restaurant,Restaurant,5.0,5,0.55,Low Priority
+569,India,Hyderabad,SAI DURGA TEA POINT,6305737934,https://maps.app.goo.gl/zaVwRy8tEc2qAd7E7,Restaurant,Restaurant,4.3,3,0.55,Low Priority
+570,India,Hyderabad,Madhuram Kitchen,9412179999,https://maps.app.goo.gl/8y3hU5nEuNUKHFuE6,Restaurant,Restaurant,4.4,19,0.55,Low Priority
+571,India,Hyderabad,MRCB - Non Veg Supermarket,8341505888,https://maps.app.goo.gl/aygeWTJhPsG8E3Nz5,Restaurant,Restaurant,2.2,27,0.55,Low Priority
+572,India,Hyderabad,Sree Bakers Ashoknagar,9395548886,https://maps.app.goo.gl/sLxsqPt69oiXp9Lt8,Cafe,Restaurant,4.0,934,0.55,Low Priority
+573,India,Hyderabad,Nethi chitti chitti idly,6300638626,https://maps.app.goo.gl/XXYkWEJ9HX3eEbcQ7,Restaurant,Restaurant,4.8,4,0.55,Low Priority
+574,India,Hyderabad,Mamu'z Fried Chicken,9505325150,https://maps.app.goo.gl/wfo1ioiagWfwrocG9,Restaurant,Restaurant,4.7,15,0.55,Low Priority
+575,India,Hyderabad,Jai Bhavani Tiffin Center,9618252218,https://maps.app.goo.gl/Py2A965tDjF6ipSx5,Restaurant,Restaurant,3.7,224,0.55,Low Priority
+576,India,Hyderabad,SRI LV Bangalore IYENGAR Bakery,9701237019,https://maps.app.goo.gl/9wsSEWe3nfypTZoX9,Cafe,Restaurant,3.9,97,0.55,Low Priority
+577,India,Hyderabad,Ponganalu & Pulluntalu,9963788274,https://maps.app.goo.gl/dL6ewxVQBngrHZ7r8,Restaurant,Restaurant,4.5,2,0.55,Low Priority
+578,India,Hyderabad,Hungry Birds Food Court,6305558187,https://maps.app.goo.gl/VwDfDaDk3rXMYwuZ6,Cafe,Restaurant,4.3,4,0.55,Low Priority
+579,India,Hyderabad,SAI FAST FOODS,9989393936,https://maps.app.goo.gl/HSSQTu9TTWRQC8vp6,Restaurant,Restaurant,0.0,0,0.55,Low Priority
+580,India,Hyderabad,Amrutha Paniyam,9966833608,https://maps.app.goo.gl/RzGsC776PJM9i5uD6,Restaurant,Restaurant,5.0,19,0.55,Low Priority
+581,USA,Chicago,Cafecito,13122634750,https://maps.app.goo.gl/HGtohwhmoG8pG8Sw6,Restaurant,Restaurant,4.5,890,0.55,Low Priority
+582,USA,Chicago,Pittsfield Cafe,13126411806,https://maps.app.goo.gl/vKYuJcnuUnqEdFzr5,Cafe,Restaurant,4.2,1702,0.55,Low Priority
+583,USA,Chicago,Millennium Park Corporate Apartments,17732761099,https://maps.app.goo.gl/VJWijkAEWdtLTGQv5,Hotel,Hotel,4.4,50,0.55,Low Priority
+584,USA,Chicago,Chiya Chai Loop,13123744922,https://maps.app.goo.gl/t26nuEqaS2GHhdUSA,Restaurant,Restaurant,4.3,683,0.55,Low Priority
+585,USA,Chicago,Green Apple PHOever,13124569995,https://maps.app.goo.gl/gBvStfyTpK88m8GB6,Restaurant,Restaurant,4.3,403,0.55,Low Priority
+632,India,Chennai,Excellent Coaching Center,9952939870,Excellent Coaching Center,Coaching Center,Coaching Center,4.7,93,0.55,Low Priority
+633,India,Chennai,T.I.M.E. Annanagar,8939972102,T.I.M.E. Annanagar,Coaching Center,Coaching Center,4.6,802,0.55,Low Priority
+634,India,Chennai,Shikshaa Coaching Centre,9841101823,Shikshaa Coaching Centre,Coaching Center,Coaching Center,4.9,177,0.55,Low Priority
+635,India,Chennai,TNPSC COACHING CENTRE IN CHENNAI,7305412213,TNPSC COACHING CENTRE IN CHENNAI,Coaching Center,Coaching Center,5.0,3,0.55,Low Priority
+636,India,Chennai,Anand Institute,9841469557,Anand Institute,Coaching Center,Coaching Center,4.9,130,0.55,Low Priority
+637,India,Chennai,Government exam coaching center,9884955017,Government exam coaching center,Coaching Center,Coaching Center,5.0,4,0.55,Low Priority
+638,India,Chennai,Singapore Skilled Training & Testing Centre - Chennai,9962840610,Singapore Skilled Training & Testing Centre - Chennai,Coaching Center,Coaching Center,4.8,288,0.55,Low Priority
+639,India,Chennai,Learning Support Centre,9962251512,Learning Support Centre,Coaching Center,Coaching Center,4.3,23,0.55,Low Priority
+646,India,Chennai,UK LEARNING CENTER,9080003813,UK LEARNING CENTER,Coaching Center,Coaching Center,5.0,4,0.55,Low Priority
+647,India,Chennai,NXT GEN LEARNING CENTER,9941532778,NXT GEN LEARNING CENTER,Coaching Center,Coaching Center,5.0,5,0.55,Low Priority
+648,India,Chennai,Success learning center,9790920305,Success learning center,Coaching Center,Coaching Center,5.0,1,0.55,Low Priority
+649,India,Chennai,ACHAM THAVIR LEARNING CENTER,8778110229,ACHAM THAVIR LEARNING CENTER,Coaching Center,Coaching Center,4.7,18,0.55,Low Priority
+650,India,Chennai,RSP LEARNING CENTER,9384433437,RSP LEARNING CENTER,Coaching Center,Coaching Center,5.0,9,0.55,Low Priority
+651,India,Chennai,Kidis Kingdom Daycare Center,8508667788,Kidis Kingdom Daycare Center,Education Center,Coaching Center,4.9,39,0.55,Low Priority
+652,India,Chennai,Knowledge Education Center,9884616761,Knowledge Education Center,Education Center,Coaching Center,5.0,1,0.55,Low Priority
+653,India,Chennai,Mahalakshmi education centre,6379388118,Mahalakshmi education centre,Education Center,Coaching Center,5.0,2,0.55,Low Priority
+654,India,Chennai,KORMINS ACADEMY,6382601382,KORMINS ACADEMY,Education Center,Coaching Center,5.0,8,0.55,Low Priority
+655,India,Chennai,Mothers care special education center,8925771299,Mothers care special education center,Education Center,Coaching Center,5.0,33,0.55,Low Priority
+656,India,Chennai,PD study centre,8939161579,PD study centre,Education Center,Coaching Center,0.0,0,0.55,Low Priority
+657,India,Chennai,NJ Maths Tuition Centre,8695070790,NJ Maths Tuition Centre,Education Center,Coaching Center,5.0,1,0.55,Low Priority
+658,India,Chennai,A1 coaching Center,9791503368,A1 coaching Center,Education Center,Coaching Center,5.0,11,0.55,Low Priority
+659,India,Chennai,Bonjour French Coaching center,9884022118,Bonjour French Coaching center,Coaching Center,Coaching Center,5.0,28,0.55,Low Priority
+666,India,Chennai,ATS maths tuition,9444735276,ATS maths tuition,Education Center,Coaching Center,5.0,10,0.55,Low Priority
+668,India,Chennai,SHRINE TUTION CENTRE SPECIAL COACHING FOR MATHS,8248040144,SHRINE TUTION CENTRE SPECIAL COACHING FOR MATHS,Study Center,Coaching Center,4.9,19,0.55,Low Priority
+669,India,Chennai,Mithrah Maths Coaching,9176669424,Mithrah Maths Coaching,Study Center,Coaching Center,5.0,37,0.55,Low Priority
+673,USA,Chicago,Community Social Skills,17738170024,Community Social Skills,Education Center,Coaching Center,0.0,0,0.55,Low Priority
+674,USA,Chicago,D J Brooks Headstart Center,17739552818,D J Brooks Headstart Center,Education Center,Coaching Center,3.5,8,0.55,Low Priority
+675,India,Chennai,LUCKY TUTION CENTRE,9500102977,LUCKY TUTION CENTRE,Study Center,Coaching Center,4.9,21,0.55,Low Priority
+676,India,Chennai,Mithraa Tution Centre,9884608609,Mithraa Tution Centre,Study Center,Coaching Center,5.0,20,0.55,Low Priority
+677,India,Chennai,SECRET TUITION CENTRE,9025535698,SECRET TUITION CENTRE,Study Center,Coaching Center,4.9,88,0.55,Low Priority
+678,India,Chennai,VELAN TUITION CENTRE,9884114212,VELAN TUITION CENTRE,Study Center,Coaching Center,5.0,20,0.55,Low Priority
+679,India,Chennai,Royal Tuition Centre and Academy,9677188066,Royal Tuition Centre and Academy,Study Center,Coaching Center,5.0,93,0.55,Low Priority
+680,India,Chennai,JIAS SCIENCE TUITION,9043956058,JIAS SCIENCE TUITION,Study Center,Coaching Center,5.0,128,0.55,Low Priority
+681,India,Chennai,VP Academy - tuition centre,9962164826,VP Academy - tuition centre,Study Center,Coaching Center,5.0,47,0.55,Low Priority
+682,India,Chennai,SMA TUITIONS - SCIENCE & MATH ACADEMY,9940570319,SMA TUITIONS - SCIENCE & MATH ACADEMY,Study Center,Coaching Center,5.0,5,0.55,Low Priority
+683,India,Chennai,Deepa Tuition Centre,9445420548,Deepa Tuition Centre,Study Center,Coaching Center,4.9,86,0.55,Low Priority
+684,India,Chennai,KP Maths & Science Tuition,9344865209,KP Maths & Science Tuition,Study Center,Coaching Center,5.0,57,0.55,Low Priority
+685,India,Chennai,SKV TUITION,9841714800,SKV TUITION,Study Center,Coaching Center,4.8,38,0.55,Low Priority
+686,India,Chennai,CBSE MATHS AND SCIENCE TUITION,8939941024,CBSE MATHS AND SCIENCE TUITION,Study Center,Coaching Center,5.0,6,0.55,Low Priority
+687,India,Chennai,Study Smart Tuition classes,6374567753,Study Smart Tuition classes,Study Center,Coaching Center,5.0,10,0.55,Low Priority
+688,India,Chennai,Learn ease tutors,9080481944,Learn ease tutors,Study Center,Coaching Center,5.0,2,0.55,Low Priority
+690,India,Chennai,Aspire Vidyalaya Tuition Centre,8438222486,Aspire Vidyalaya Tuition Centre,Study Center,Coaching Center,4.9,115,0.55,Low Priority
+691,India,Chennai,Subhan Tuition,9087470202,Subhan Tuition,Study Center,Coaching Center,5.0,3,0.55,Low Priority
+699,India,Chennai,Spark Brain Tuition center,8939381456,Spark Brain Tuition center,Education Center,Coaching Center,4.8,28,0.55,Low Priority
+704,India,Chennai,"Ideal study center - Physics, Chemistry",9361491475,"Ideal study center - Physics, Chemistry",Education Center,Coaching Center,5.0,21,0.55,Low Priority
+705,India,Chennai,Chennai Study Hall,6380718575,Chennai Study Hall,Study Center,Coaching Center,4.9,45,0.55,Low Priority
+706,India,Chennai,The Study Point Tuition Center,9514177786,The Study Point Tuition Center,Coaching Center,Coaching Center,5.0,6,0.55,Low Priority
+728,India,Chennai,Drawing Park school of arts,6380768833,Drawing Park school of arts,Art School,Art School,5.0,44,0.55,Low Priority
+734,India,Chennai,HARITHAA ART SCHOOL,9444532255,HARITHAA ART SCHOOL,Art School,Art School,5.0,25,0.55,Low Priority
+735,India,Chennai,Hemas Art Classes,9710927814,Hemas Art Classes,Art School,Art School,5.0,31,0.55,Low Priority
+736,India,Chennai,Monalisa art club,9884547697,Monalisa art club,Art School,Art School,5.0,25,0.55,Low Priority
+737,India,Chennai,"LEAP Academy Chennai, a Unit of GopaljI Skill Development Trust",4431470152,"LEAP Academy Chennai, a Unit of GopaljI Skill Development Trust",Coaching Center,Coaching Center,5.0,1,0.55,Low Priority
+764,India,Chennai,CSS Computer College Royapettah,9840297873,CSS Computer College Royapettah,Education Center,Coaching Center,5.0,175,0.55,Low Priority
+767,India,Chennai,BEST COMPUTER EDUCATION,7305597800,BEST COMPUTER EDUCATION,Education Center,Coaching Center,4.8,57,0.55,Low Priority
+771,India,Chennai,vivekanada vocational training,9884028298,vivekanada vocational training,Education Center,Coaching Center,4.4,17,0.55,Low Priority
+773,India,Chennai,Creative Computer Education,9840256646,Creative Computer Education,Education Center,Coaching Center,5.0,37,0.55,Low Priority
+775,India,Chennai,BSS Computer Institute,8838361342,BSS Computer Institute,Education Center,Coaching Center,4.9,49,0.55,Low Priority
+776,India,Chennai,Akila Typewriting & Computer Institute,9789810270,Akila Typewriting & Computer Institute,Education Center,Coaching Center,4.9,96,0.55,Low Priority
+795,India,Pune,SS Computer Institute,8007986919,SS Computer Institute,Education Center,Coaching Center,4.9,62,0.55,Low Priority
+797,India,Pune,Shakti Computer Institute,9834585659,Shakti Computer Institute,Education Center,Coaching Center,4.8,17,0.55,Low Priority
+802,India,Pune,A20 Coding Academy,8055656566,A20 Coding Academy,Education Center,Coaching Center,4.9,16,0.55,Low Priority
+803,India,Pune,VowTech IT Training Center and Software Development Classes,8796523164,VowTech IT Training Center and Software Development Classes,Coaching Center,Coaching Center,5.0,662,0.55,Low Priority
+805,India,Pune,SAMARTH COMPUTERS,9834899329,SAMARTH COMPUTERS,Coaching Center,Coaching Center,4.8,157,0.55,Low Priority
+806,India,Pune,Computer Typing Course,9284193285,Computer Typing Course,Coaching Center,Coaching Center,4.6,11,0.55,Low Priority
+819,USA,Houston,Houston Medical Billing Schools,18324296631,Houston Medical Billing Schools,Education Center,Coaching Center,0.0,0,0.55,Low Priority
+821,USA,Houston,Mohr Academy,12815295298,Mohr Academy,Education Center,Coaching Center,5.0,5,0.55,Low Priority
+829,India,Pune,APEKSHA CLASSES HOME TUITION,9130594087,APEKSHA CLASSES HOME TUITION,Education Center,Coaching Center,5.0,8,0.55,Low Priority
+833,India,Pune,Pratham Coaching Classes,9767503169,Pratham Coaching Classes,Coaching Center,Coaching Center,4.9,119,0.55,Low Priority
+834,India,Pune,Vision Coaching Classes,9689924995,Vision Coaching Classes,Education Center,Coaching Center,4.9,57,0.55,Low Priority
+835,India,Pune,RAWOOL CLASSES PUNE,9657416278,RAWOOL CLASSES PUNE,Coaching Center,Coaching Center,5.0,3,0.55,Low Priority
+836,India,Pune,Spoken English Classes,9158460253,Spoken English Classes,Coaching Center,Coaching Center,4.9,206,0.55,Low Priority
+837,India,Pune,SUMITRA CLASSES PUNE,9372408267,SUMITRA CLASSES PUNE,Coaching Center,Coaching Center,5.0,2,0.55,Low Priority
+838,India,Pune,Interactive Teaching Commerce Classes,8208980660,Interactive Teaching Commerce Classes,Coaching Center,Coaching Center,5.0,78,0.55,Low Priority
+842,India,Pune,Navadisha Teachers Training Course - Pune,8007988677,Navadisha Teachers Training Course - Pune,Education Center,Coaching Center,4.8,22,0.55,Low Priority
+843,India,Pune,Pune Institute,8793166550,Pune Institute,Education Center,Coaching Center,3.7,6,0.55,Low Priority
+844,India,Pune,"Bankar Classes, Hadapsar, Pune",9762801821,"Bankar Classes, Hadapsar, Pune",Coaching Center,Coaching Center,4.9,1468,0.55,Low Priority
+845,India,Pune,Nair Coaching Academy,9850667744,Nair Coaching Academy,Education Center,Coaching Center,4.9,191,0.55,Low Priority
+846,India,Pune,Reddys Coaching Classes Hadapsar - Reddy's Institute of Excellence,7588950011,Reddys Coaching Classes Hadapsar - Reddy's Institute of Excellence,Coaching Center,Coaching Center,5.0,55,0.55,Low Priority
+854,India,Pune,श्रीजया Abacus 🧮 & Vedic Maths Tutor,7869709971,श्रीजया Abacus 🧮 & Vedic Maths Tutor,Education Center,Coaching Center,5.0,24,0.55,Low Priority
+855,India,Pune,"Kirti's Maths,Stat & Commerce Classes",9890991249,"Kirti's Maths,Stat & Commerce Classes",Coaching Center,Coaching Center,5.0,136,0.55,Low Priority
+856,India,Pune,"Omkar's Studypoint Academy, Kothrud, Pune",9405262258,"Omkar's Studypoint Academy, Kothrud, Pune",Coaching Center,Coaching Center,5.0,75,0.55,Low Priority
+857,India,Pune,The Soulfull Maths Coaching Centre,9833977440,The Soulfull Maths Coaching Centre,Coaching Center,Coaching Center,5.0,26,0.55,Low Priority
+858,India,Pune,Easy Maths,9764007392,Easy Maths,Education Center,Coaching Center,5.0,14,0.55,Low Priority
+863,India,Pune,GODBOLE CLASSES,9922216520,GODBOLE CLASSES,Education Center,Coaching Center,5.0,29,0.55,Low Priority
+868,India,Pune,"Tutor Souls IELTS, PTE and Spoken English",9067094128,"Tutor Souls IELTS, PTE and Spoken English",Education Center,Coaching Center,4.9,112,0.55,Low Priority
+869,India,Pune,PYRAMID TRAINING INSTITUTES SPOKEN ENGLISH CLASS,8308285068,PYRAMID TRAINING INSTITUTES SPOKEN ENGLISH CLASS,Coaching Center,Coaching Center,5.0,161,0.55,Low Priority
+871,India,Pune,Best Online Spoken English and IELTS Classes- Infinity Academy,9766684966,Best Online Spoken English and IELTS Classes- Infinity Academy,Education Center,Coaching Center,5.0,64,0.55,Low Priority
+873,India,Pune,Eloquent Academy,9371236552,Eloquent Academy,Education Center,Coaching Center,4.7,54,0.55,Low Priority
+875,India,Pune,Fly High Phonics Classes,9822379911,Fly High Phonics Classes,Education Center,Coaching Center,5.0,145,0.55,Low Priority
+878,India,Pune,Aora Academy l Tuition Classes,9529749279,Aora Academy l Tuition Classes,Education Center,Coaching Center,5.0,5,0.55,Low Priority
+883,USA,Houston,Technical Education Center,12816345671,Technical Education Center,Education Center,Coaching Center,4.3,8,0.55,Low Priority
+886,India,Pune,Inspiring English Academy & IELTS Institute,9975250537,Inspiring English Academy & IELTS Institute,Coaching Center,Coaching Center,5.0,83,0.55,Low Priority
+891,India,Pune,"BHASKAR'S Spoken English, French & IELTS (Pune)",9898589463,"BHASKAR'S Spoken English, French & IELTS (Pune)",Coaching Center,Coaching Center,4.0,2,0.55,Low Priority
+927,India,Pune,Kishoree's Art Academy,9923727072,Kishoree's Art Academy,Art School,Art School,5.0,9,0.55,Low Priority
+928,India,Pune,Radhika Art & Craft Classes,9822894744,Radhika Art & Craft Classes,Art School,Art School,4.8,22,0.55,Low Priority
+929,India,Pune,Soul art studio,8087764200,Soul art studio,Art School,Art School,4.9,36,0.55,Low Priority
+930,India,Pune,Art & Painting Classes,8550993374,Art & Painting Classes,Art School,Art School,4.9,13,0.55,Low Priority
+931,India,Pune,Rupkala Drawing Classes,9096579134,Rupkala Drawing Classes,Art School,Art School,4.9,102,0.55,Low Priority
+932,India,Pune,Payal Drawing & Painting online and offline Classes for Kids,8149819126,Payal Drawing & Painting online and offline Classes for Kids,Art School,Art School,4.9,14,0.55,Low Priority
+933,India,Pune,Hobby Painting Classes & Sales,9822874385,Hobby Painting Classes & Sales,Art School,Art School,5.0,35,0.55,Low Priority
+667,India,Chennai,"Maths Tuition From 6th to 12th ( CBSE , State Board , ICSE , IGCSE ) and Diploma",9789021895,"Maths Tuition From 6th to 12th ( CBSE , State Board , ICSE , IGCSE ) and Diploma",Study Center,Coaching Center,5.0,62,0.546,Low Priority
+689,India,Chennai,Chennai Home Tuition Porur | Home Tutors for Maths Physics Chemistry Hindi French | CBSE ICSE IGCSE,9380055427,Chennai Home Tuition Porur | Home Tutors for Maths Physics Chemistry Hindi French | CBSE ICSE IGCSE,Study Center,Coaching Center,3.0,2,0.546,Low Priority
+807,India,Pune,"Zen Infotech-Computer Typing Institute & Advance Computer Courses in Pimple Gurav, Pune",9822123647,"Zen Infotech-Computer Typing Institute & Advance Computer Courses in Pimple Gurav, Pune",Education Center,Coaching Center,4.9,250,0.546,Low Priority
+815,India,Pune,"C&D Tutorials -Coaching center and Home tutoring services in NIBM, Undri",8709443906,"C&D Tutorials -Coaching center and Home tutoring services in NIBM, Undri",Education Center,Coaching Center,5.0,4,0.546,Low Priority
+867,India,Pune,Matrix Science Academy - Ravet | 8th - 10th CBSE and SSC Coaching 11th - 12th Science,8484807149,Matrix Science Academy - Ravet | 8th - 10th CBSE and SSC Coaching 11th - 12th Science Coaching JEE NEET MHT-CET Foundation,Coaching Center,Coaching Center,4.6,82,0.546,Low Priority
+887,India,Pune,"ENGLISH ESSENTIALS--Be Brilliant. Coaching in English for Schools, IEO, IELTS, SAT and more",9930763114,"ENGLISH ESSENTIALS--Be Brilliant. Coaching in English for Schools, IEO, IELTS, SAT and more",Coaching Center,Coaching Center,4.7,33,0.546,Low Priority
+888,India,Pune,Online ABKO English Academy | Spoken English | IELTS | OET| PTE | TOEFL | Personality Development classes in Dhankawadi,7719019019,Online ABKO English Academy | Spoken English | IELTS | OET| PTE | TOEFL | Personality Development classes in Dhankawadi,Education Center,Coaching Center,4.9,45,0.546,Low Priority
+612,USA,Chicago,Skydog Workshops,16302489734,Skydog Workshops,Art School,Art School,0.0,0,0.542,Low Priority
+714,India,Chennai,The Irwog Media Academy,8553357827,The Irwog Media Academy,Drama School,Drama School,4.9,41,0.158,Low Priority
+902,India,Pune,Acting and theatre Group,7350019531,Acting and theatre Group,Drama School,Drama School,4.5,56,0.158,Low Priority
+586,India,Chennai,"TUITION CENTRE IN NANGANALLUR, CBSE, STATE BOARD",9940213209,"TUITION CENTRE IN NANGANALLUR, CBSE, STATE BOARD",Tuition Center,Study Center,5.0,27,0.15,Low Priority
+587,India,Chennai,"Best Online and Regular CBSE Tuition in Gerugambakkam, chennai",9884249741,"Best Online and Regular CBSE Tuition in Gerugambakkam, chennai",Tuition Center,Study Center,4.9,19,0.15,Low Priority
+588,India,Chennai,Achievers tutoring center ATC Nungambakkam,8072804369,Achievers tutoring center ATC Nungambakkam,Tuition Center,Study Center,5.0,54,0.15,Low Priority
+589,India,Chennai,Vinayaga Tuition,6381858387,Vinayaga Tuition,Tuition Center,Study Center,4.9,19,0.15,Low Priority
+590,India,Chennai,Vidya Mandir(Hindi Tuition Classes),9940671155,Vidya Mandir(Hindi Tuition Classes),Tuition Center,Study Center,5.0,45,0.15,Low Priority
+591,India,Chennai,SUCCESS TUITION CENTRE,9789471779,SUCCESS TUITION CENTRE,Tuition Center,Study Center,5.0,97,0.15,Low Priority
+592,India,Chennai,"SS Tuition, Ramasamy Bandalu Alandur Chennai",8838884723,"SS Tuition, Ramasamy Bandalu Alandur Chennai",Tuition Center,Study Center,5.0,2,0.15,Low Priority
+593,India,Chennai,Home tuition (Maths & Tamil),9884742302,Home tuition (Maths & Tamil),Tuition Center,Study Center,5.0,5,0.15,Low Priority
+594,India,Chennai,Learner's point Maths Tuition,9788408866,Learner's point Maths Tuition,Tuition Center,Study Center,5.0,41,0.15,Low Priority
+595,India,Chennai,Indira institute of mathematics tuition centre,8870604627,Indira institute of mathematics tuition centre,Tuition Center,Study Center,5.0,10,0.15,Low Priority
+596,India,Chennai,Senthooran Tuition Centre,4423640102,Senthooran Tuition Centre,Tuition Center,Study Center,4.6,30,0.15,Low Priority
+597,India,Chennai,Best Tuition Centre,9361455712,Best Tuition Centre,Tuition Center,Study Center,5.0,15,0.15,Low Priority
+598,India,Chennai,VIN HOME TUITION,8754096558,VIN HOME TUITION,Tuition Center,Study Center,5.0,1,0.15,Low Priority
+599,India,Chennai,Private Tutor,9944028435,Private Tutor,Tuition Center,Study Center,0.0,0,0.15,Low Priority
+600,India,Chennai,Chennai Home Tuition Tutors Perambur | Home Tutors for Maths Physics Chemistry | CBSE ICSE IGCSE,8144095907,Chennai Home Tuition Tutors Perambur | Home Tutors for Maths Physics Chemistry | CBSE ICSE IGCSE,Tuition Center,Study Center,2.9,10,0.15,Low Priority
+601,India,Chennai,JASMINE MATHS ONLINE TUITION,9566330113,JASMINE MATHS ONLINE TUITION,Tuition Center,Study Center,5.0,44,0.15,Low Priority
+602,India,Chennai,Moohambikai Maths Tuition Centre (centum Srinivasan ),4423643057,Moohambikai Maths Tuition Centre (centum Srinivasan ),Tuition Center,Study Center,4.3,166,0.15,Low Priority
+603,India,Chennai,K.S. MATHEMATICS HOME TUITION,9952382245,K.S. MATHEMATICS HOME TUITION,Tuition Center,Study Center,5.0,10,0.15,Low Priority
+604,India,Chennai,HOME TUITION NEAR KOLATUR,8015773099,HOME TUITION NEAR KOLATUR,Tuition Center,Study Center,5.0,1,0.15,Low Priority
+605,India,Chennai,Chennai Home Tuition Tutors Royapettah,6393279654,Chennai Home Tuition Tutors Royapettah,Tuition Center,Study Center,5.0,1,0.15,Low Priority
+606,India,Chennai,360 Degree Math Learning Centre,7358249848,360 Degree Math Learning Centre,Tuition Center,Study Center,4.9,43,0.15,Low Priority
+607,India,Chennai,KV TUITION,9962651313,KV TUITION,Tuition Center,Study Center,5.0,7,0.15,Low Priority
+608,India,Chennai,Dilli Maths Home Tuition,9841192270,Dilli Maths Home Tuition,Tuition Center,Study Center,4.9,49,0.15,Low Priority
+609,India,Chennai,JS Academy Maths Tuition centre,9940206076,JS Academy Maths Tuition centre,Tuition Center,Study Center,4.9,134,0.15,Low Priority
+613,USA,Chicago,World Language Academy,17732937794,World Language Academy,Language School,Language School,0.0,0,0.15,Low Priority
+614,USA,Chicago,Language School,13136789509,Language School,Language School,Language School,0.0,0,0.15,Low Priority
+615,India,Chennai,Eswar Mathematics Tuition centre,9941120361,Eswar Mathematics Tuition centre,Tuition Center,Study Center,4.9,190,0.15,Low Priority
+616,India,Chennai,Devi's Home Tuition,9361715370,Devi's Home Tuition,Tuition Center,Study Center,4.9,51,0.15,Low Priority
+617,India,Chennai,PLR Math Classes (Tuition) CBSE Board,8667856334,PLR Math Classes (Tuition) CBSE Board,Tuition Center,Study Center,5.0,91,0.15,Low Priority
+618,India,Chennai,KRISH TUITION CENTRE,8300130510,KRISH TUITION CENTRE,Tuition Center,Study Center,5.0,21,0.15,Low Priority
+619,India,Chennai,Cbse Accounts Home Tuition,8056090408,Cbse Accounts Home Tuition,Tuition Center,Study Center,5.0,4,0.15,Low Priority
+620,India,Chennai,FRENCH & GERMAN Language Classes,7550144109,FRENCH & GERMAN Language Classes,Tuition Center,Study Center,4.9,13,0.15,Low Priority
+621,India,Chennai,Little Einstein Academy,9962852575,Little Einstein Academy,Tuition Center,Study Center,4.9,109,0.15,Low Priority
+622,India,Chennai,JASMIN MATHS ONLINE TUITION,9445074760,JASMIN MATHS ONLINE TUITION,Tuition Center,Study Center,5.0,5,0.15,Low Priority
+623,India,Chennai,Engineering Maths Tuition Adyar,9940224041,Engineering Maths Tuition Adyar,Tuition Center,Study Center,5.0,81,0.15,Low Priority
+624,India,Chennai,Karthika - CBSE Physics Tuition,9789885138,Karthika - CBSE Physics Tuition,Tuition Center,Study Center,5.0,12,0.15,Low Priority
+625,India,Chennai,RR Maths Academy,9840321584,RR Maths Academy,Tuition Center,Study Center,4.9,157,0.15,Low Priority
+626,India,Chennai,Smart Tuition Centre,9790801731,Smart Tuition Centre,Tuition Center,Study Center,4.5,8,0.15,Low Priority
+627,India,Chennai,Shiva Shakthi Hindi Tution Center,9840476534,Shiva Shakthi Hindi Tution Center,Tuition Center,Study Center,4.9,32,0.15,Low Priority
+628,India,Chennai,The Learning Hub Tuition Centre,8838741288,The Learning Hub Tuition Centre,Tuition Center,Study Center,5.0,17,0.15,Low Priority
+629,India,Chennai,Future goals learning center,7448328826,Future goals learning center,Tuition Center,Study Center,4.9,16,0.15,Low Priority
+630,India,Chennai,Rising Waves Learning Center,9619851757,Rising Waves Learning Center,Tuition Center,Study Center,5.0,51,0.15,Low Priority
+631,India,Chennai,Guru maths learning center,8072170537,Guru maths learning center,Tuition Center,Study Center,0.0,0,0.15,Low Priority
+640,USA,Chicago,Confucius Institute in Chicago,17735340021,Confucius Institute in Chicago,Language School,Language School,2.6,5,0.15,Low Priority
+641,USA,Chicago,My Chicago French Tutor,13127197667,My Chicago French Tutor,Language School,Language School,0.0,0,0.15,Low Priority
+642,USA,Chicago,Wordwise...a communications agency,17744373141,Wordwise...a communications agency,Language School,Language School,0.0,0,0.15,Low Priority
+643,USA,Chicago,Chicago Spanish,17606015991,Chicago Spanish,Language School,Language School,5.0,1,0.15,Low Priority
+644,USA,Chicago,La Difunta Language,12628852633,La Difunta Language,Language School,Language School,0.0,0,0.15,Low Priority
+645,India,Chennai,GEMSTONE LEARNING CENTER,9840326886,GEMSTONE LEARNING CENTER,Training Center,Training Institute,5.0,10,0.15,Low Priority
+660,India,Chennai,Karthikeyan Maths Tuition,9003164782,Karthikeyan Maths Tuition,Private Tutor,Study Center,5.0,295,0.15,Low Priority
+661,India,Chennai,A+ MATH Tuition centre,9790914562,A+ MATH Tuition centre,Tuition Center,Study Center,5.0,11,0.15,Low Priority
+662,India,Chennai,MATHS TUITION,9444332227,MATHS TUITION,Tuition Center,Study Center,5.0,31,0.15,Low Priority
+663,India,Chennai,AGS MATHS TUITION,9884153151,AGS MATHS TUITION,Tuition Center,Study Center,4.9,84,0.15,Low Priority
+664,India,Chennai,Shirusti Classes,9176435432,Shirusti Classes,Tuition Center,Study Center,5.0,24,0.15,Low Priority
+665,India,Chennai,AngleGravity Math & Science Academy,9576367133,AngleGravity Math & Science Academy,Private Tutor,Study Center,5.0,7,0.15,Low Priority
+670,USA,Chicago,Carpenter Training Center,13124927771,Carpenter Training Center,Training Center,Training Institute,4.3,7,0.15,Low Priority
+671,USA,Chicago,Kenwood Training Center,17737176067,Kenwood Training Center,Training Center,Training Institute,0.0,0,0.15,Low Priority
+672,USA,Chicago,Build the Future Learning Center,18724445312,Build the Future Learning Center,Learning Center,Training Institute,5.0,24,0.15,Low Priority
+692,India,Chennai,L.S. English Centre,8754091412,L.S. English Centre,Language School,Language School,4.6,167,0.15,Low Priority
+693,India,Chennai,THE ENGLISH ACADEMY,8106917606,THE ENGLISH ACADEMY,Language School,Language School,4.7,24,0.15,Low Priority
+694,India,Chennai,SPOKEN HINDI ( READ & WRITE ) | SPOKEN ENGLISH | PUBLIC SPEAKING | PHONICS ( ONLINE & OFFLINE ),7200548312,SPOKEN HINDI ( READ & WRITE ) | SPOKEN ENGLISH | PUBLIC SPEAKING | PHONICS ( ONLINE & OFFLINE ),Language School,Language School,4.9,53,0.15,Low Priority
+695,India,Chennai,"INA Spoken English & Spoken Hindi ""INA: Your Path to Fluency.""",9884584984,"INA Spoken English & Spoken Hindi ""INA: Your Path to Fluency.""",Language School,Language School,4.9,86,0.15,Low Priority
+696,India,Chennai,Guru-Shishya Tuition Center,9176562747,Guru-Shishya Tuition Center,Language School,Language School,4.9,63,0.15,Low Priority
+697,India,Chennai,IELTS / CELPIP / TOEFL / GRE / PTE / DUOLINGO / SPOKEN ENGLISH COACHING CENTER.,7200199657,IELTS / CELPIP / TOEFL / GRE / PTE / DUOLINGO / SPOKEN ENGLISH COACHING CENTER.,Language School,Language School,4.9,70,0.15,Low Priority
+698,India,Chennai,Tuition Centre Mrs.Shashikala Parthiban's English &Hindi Coaching Centre,9884069139,Tuition Centre Mrs.Shashikala Parthiban's English &Hindi Coaching Centre,Language School,Language School,5.0,4,0.15,Low Priority
+700,USA,Chicago,The Education Training Institute,13128576366,The Education Training Institute,Training Center,Training Institute,0.0,0,0.15,Low Priority
+701,USA,Chicago,Aviation Learning Experience,13127226923,Aviation Learning Experience,Flight School,Flight School,0.0,0,0.15,Low Priority
+702,USA,Chicago,Chicago Flight Center Inc,13124226359,Chicago Flight Center Inc,Flight School,Flight School,0.0,0,0.15,Low Priority
+703,USA,Chicago,LuxView Aviation,16468478880,LuxView Aviation,Flight School,Flight School,0.0,0,0.15,Low Priority
+707,India,Chennai,L.S. English Centre,8754091412,L.S. English Centre,Language School,Language School,4.6,167,0.15,Low Priority
+708,India,Chennai,"Best IELTS, TOEFL, UK, American Accent, Spoken English Training in Chennai",7358484515,"Best IELTS, TOEFL, UK, American Accent, Spoken English Training in Chennai",Language School,Language School,5.0,12,0.15,Low Priority
+709,India,Chennai,CHENNAI IELTS COACHING,9382662439,CHENNAI IELTS COACHING,Language School,Language School,5.0,5,0.15,Low Priority
+710,India,Chennai,SpeakEZ,9840718668,SpeakEZ,Language School,Language School,5.0,61,0.15,Low Priority
+738,India,Chennai,Porur Tailoring Institute & Fashion Technology,9940455089,Porur Tailoring Institute & Fashion Technology,Fashion Designing Institute,Training Institute,4.9,113,0.15,Low Priority
+739,India,Chennai,HeFi Tailoring & Fashion Designing Institute,9444720292,HeFi Tailoring & Fashion Designing Institute,Fashion Designing Institute,Training Institute,4.8,6,0.15,Low Priority
+761,USA,Houston,Computer Classes To Go,17135208500,Computer Classes To Go,Computer Training School,Training Institute,1.0,1,0.15,Low Priority
+762,USA,Houston,Code Met Me,18329705838,Code Met Me,Computer Training School,Training Institute,0.0,0,0.15,Low Priority
+763,USA,Houston,Computer Technology Solutions,12813675754,Computer Technology Solutions,Computer Training School,Training Institute,0.0,0,0.15,Low Priority
+765,India,Chennai,Qupits Tech Solutions,8072234039,Qupits Tech Solutions,Software Training Institute,Training Institute,5.0,110,0.15,Low Priority
+766,India,Chennai,Hykin Tech Software Academy,8526499291,Hykin Tech Software Academy,Software Training Institute,Training Institute,4.9,63,0.15,Low Priority
+768,India,Chennai,Institute of Communication Technology,9361267838,Institute of Communication Technology,Training Center,Training Institute,5.0,75,0.15,Low Priority
+769,India,Chennai,Software Testing Training Institute,7418818581,Software Testing Training Institute,Software Training Institute,Training Institute,5.0,7,0.15,Low Priority
+770,India,Chennai,Maruthavalli Ammal Skill Training Centre,9500031050,Maruthavalli Ammal Skill Training Centre,Training Center,Training Institute,5.0,22,0.15,Low Priority
+772,India,Chennai,Prime Source Health,6369717620,Prime Source Health,Training Center,Training Institute,4.9,33,0.15,Low Priority
+774,India,Chennai,Success Computer Training Center,9043232415,Success Computer Training Center,Computer Training Center,Training Institute,3.2,5,0.15,Low Priority
+777,India,Pune,"IT Computer Education , Dhayari Pune",8237435604,"IT Computer Education , Dhayari Pune",Computer Training Center,Training Institute,5.0,146,0.15,Low Priority
+778,India,Pune,I-Success Institute Of Computer Technology (ISICT),8149213823,I-Success Institute Of Computer Technology (ISICT),Computer Training Center,Training Institute,4.8,31,0.15,Low Priority
+779,India,Pune,Computer Training Center,9162715825,Computer Training Center,Computer Training Center,Training Institute,4.6,10,0.15,Low Priority
+780,India,Pune,Sai computer institute,9156907866,Sai computer institute,Computer Training Center,Training Institute,5.0,284,0.15,Low Priority
+781,India,Pune,NICHE COMPUTER,9881301273,NICHE COMPUTER,Computer Training Center,Training Institute,4.3,23,0.15,Low Priority
+782,India,Pune,"IT Computer Education , Dhayari Pune",8237435604,"IT Computer Education , Dhayari Pune",Computer Training Center,Training Institute,5.0,146,0.15,Low Priority
+783,India,Pune,TexCode Solution Pune,8087617616,TexCode Solution Pune,Computer Training Center,Training Institute,4.6,365,0.15,Low Priority
+784,India,Pune,Shriman Computer Typing & Shorthand Classes,9209095004,Shriman Computer Typing & Shorthand Classes,Computer Training Center,Training Institute,4.6,87,0.15,Low Priority
+785,India,Pune,DESTINE COMPUTER INSTITUTE,9028795878,DESTINE COMPUTER INSTITUTE,Computer Training Center,Training Institute,4.2,13,0.15,Low Priority
+786,India,Pune,Soham Computer Institute,8055401535,Soham Computer Institute,Computer Training Center,Training Institute,4.8,758,0.15,Low Priority
+787,India,Pune,AJINKYA COMPUTERS TRAINING INSTITUTE,7887353536,AJINKYA COMPUTERS TRAINING INSTITUTE,Computer Training Center,Training Institute,4.9,57,0.15,Low Priority
+788,India,Pune,"Shree Computers , Hadapsar| MS-CIT |Computer Training Institute",9422517925,"Shree Computers , Hadapsar| MS-CIT |Computer Training Institute",Computer Training Center,Training Institute,4.9,37,0.15,Low Priority
+789,USA,Houston,Business Training Academy LLC,12819728472,Business Training Academy LLC,Training Center,Training Institute,0.0,0,0.15,Low Priority
+790,USA,Houston,CPI Training School (Private Investigations),18326664599,CPI Training School (Private Investigations),Training Center,Training Institute,4.1,14,0.15,Low Priority
+791,USA,Houston,Houston Marine Training,17139440966,Houston Marine Training,Training Center,Training Institute,4.9,16,0.15,Low Priority
+792,USA,Houston,Houston Sap Training Online,12812505423,Houston Sap Training Online,Training Center,Training Institute,0.0,0,0.15,Low Priority
+793,USA,Houston,AG&G CPR Houston Training Center,18327882799,AG&G CPR Houston Training Center,Training Center,Training Institute,4.9,52,0.15,Low Priority
+794,India,Pune,GETWAY COMPUTER ACADEMY,9766645097,GETWAY COMPUTER ACADEMY,Training Center,Training Institute,4.9,22,0.15,Low Priority
+796,India,Pune,Success Computer Institute,9764252515,Success Computer Institute,Training Center,Training Institute,4.9,52,0.15,Low Priority
+798,India,Pune,Swamini Computer Classes,9373192660,Swamini Computer Classes,Training Center,Training Institute,4.7,28,0.15,Low Priority
+799,India,Pune,Disha Computer Institute Susgaon | C&C++ | Full Stack | Data Analytics | Tally & Accounting | Excel Courses,8237183971,Disha Computer Institute Susgaon | C&C++ | Full Stack | Data Analytics | Tally & Accounting | Excel Courses,Software Training Center,Training Institute,4.7,42,0.15,Low Priority
+800,India,Pune,"Nano Infotech, IT Training & Placement institute, Pune",9145761466,"Nano Infotech, IT Training & Placement institute, Pune",Software Training Center,Training Institute,5.0,37,0.15,Low Priority
+801,India,Pune,MCSA Training Institute In Pune,9860185920,MCSA Training Institute In Pune,Software Training Center,Training Institute,5.0,6,0.15,Low Priority
+804,India,Pune,S2 Software Training Centre,8149194600,S2 Software Training Centre,Software Training Center,Training Institute,4.9,86,0.15,Low Priority
+808,India,Pune,Parijat Shorthand and Computer Typing Institute,9892638969,Parijat Shorthand and Computer Typing Institute,Training Center,Training Institute,3.5,58,0.15,Low Priority
+809,India,Pune,Caliber Pioneers Online Tution Center,9850243821,Caliber Pioneers Online Tution Center,Training Center,Training Institute,4.9,15,0.15,Low Priority
+810,India,Pune,N M Kulkarni's Maths Academy,9823522625,N M Kulkarni's Maths Academy,Training Center,Training Institute,4.6,108,0.15,Low Priority
+811,India,Pune,Chitale's Tuition Classes,9326714989,Chitale's Tuition Classes,Training Center,Training Institute,4.7,25,0.15,Low Priority
+812,India,Pune,Awasthi (Private Tuition Classes) 8-12th std CBSE/ICSE/SSC All subject,9822639006,Awasthi (Private Tuition Classes) 8-12th std CBSE/ICSE/SSC All subject,Private Tutor,Study Center,4.9,93,0.15,Low Priority
+813,India,Pune,Tuition Classes,9930702286,Tuition Classes,Tutoring Center,Study Center,4.9,19,0.15,Low Priority
+814,India,Pune,Pratiksha Tuition classes Wakad Pune,8605402199,Pratiksha Tuition classes Wakad Pune,Tutoring Center,Study Center,5.0,5,0.15,Low Priority
+816,India,Pune,Ketan's Mathematics Home Tuitions,9371006135,Ketan's Mathematics Home Tuitions,Private Tutor,Study Center,5.0,54,0.15,Low Priority
+817,India,Pune,Manisha Home Tutor,7020027194,Manisha Home Tutor,Private Tutor,Study Center,5.0,5,0.15,Low Priority
+818,India,Pune,Shruti,9822025250,Shruti,Private Tutor,Study Center,3.7,3,0.15,Low Priority
+820,USA,Houston,Connect Learning LLC,17137836188,Connect Learning LLC,Computer Training Center,Training Institute,0.0,0,0.15,Low Priority
+822,USA,Houston,A3i,244938290253,A3i,Software Training Center,Training Institute,0.0,0,0.15,Low Priority
+823,USA,Houston,Tutor Blasts,17133319129,Tutor Blasts,Tutoring Center,Study Center,5.0,3,0.15,Low Priority
+824,India,Pune,Faith Academy Home Tuitions,9867958950,Faith Academy Home Tuitions,Private Tutor,Study Center,0.0,0,0.15,Low Priority
+825,India,Pune,In-home Tutoring services,7972282217,In-home Tutoring services,Private Tutor,Study Center,5.0,91,0.15,Low Priority
+826,India,Pune,COACH UP CLASSES,9922446468,COACH UP CLASSES,Private Tutor,Study Center,4.9,30,0.15,Low Priority
+827,India,Pune,Shree Classes & Home Tuition (wagholi),7709310756,Shree Classes & Home Tuition (wagholi),Private Tutor,Study Center,4.9,26,0.15,Low Priority
+828,India,Pune,KUMAR HOME TUITIONS,9404933101,KUMAR HOME TUITIONS,Private Tutor,Study Center,4.2,5,0.15,Low Priority
+830,India,Pune,Sonline Tutor,7014707103,Sonline Tutor,Private Tutor,Study Center,3.8,161,0.15,Low Priority
+831,India,Pune,Avanti: The Home Tutor,8625946349,Avanti: The Home Tutor,Private Tutor,Study Center,5.0,20,0.15,Low Priority
+832,India,Pune,TUITION Classes Lkg to 8th,9975084689,TUITION Classes Lkg to 8th,Tutoring Center,Study Center,5.0,16,0.15,Low Priority
+839,India,Pune,New Learning Center (TTC/NTT/ECCE),9923299452,New Learning Center (TTC/NTT/ECCE),Learning Center,Training Institute,5.0,214,0.15,Low Priority
+840,India,Pune,The Learning Tree Academy Educational classes,8793355643,The Learning Tree Academy Educational classes,Learning Center,Training Institute,5.0,5,0.15,Low Priority
+841,India,Pune,Little Hugs Daycare Center,9975752258,Little Hugs Daycare Center,Learning Center,Training Institute,5.0,20,0.15,Low Priority
+847,India,Pune,Mathematics by Sneha,8788022582,Mathematics by Sneha,Private Tutor,Study Center,5.0,10,0.15,Low Priority
+848,India,Pune,Maths Classes,9855425170,Maths Classes,Private Tutor,Study Center,4.9,89,0.15,Low Priority
+849,USA,Houston,B-Y Private Tutoring,12542841168,B-Y Private Tutoring,Tutoring Center,Study Center,5.0,5,0.15,Low Priority
+850,USA,Houston,CoachTHFox,18324656637,CoachTHFox,Private Tutor,Study Center,0.0,0,0.15,Low Priority
+851,USA,Houston,GEMINI LEARNING CENTER,18322834887,GEMINI LEARNING CENTER,Learning Center,Training Institute,5.0,3,0.15,Low Priority
+852,USA,Houston,Training center,17137434095,Training center,Training Center,Training Institute,0.0,0,0.15,Low Priority
+853,USA,Houston,Rack Transporters Training,12819901631,Rack Transporters Training,Training Center,Training Institute,5.0,3,0.15,Low Priority
+859,India,Pune,Private math science class,7077790179,Private math science class,Private Tutor,Study Center,0.0,0,0.15,Low Priority
+860,India,Pune,Maths Classes by Rupali Ubale,9689881873,Maths Classes by Rupali Ubale,Tutoring Center,Study Center,5.0,14,0.15,Low Priority
+861,India,Pune,Maths and Science Classes by Chandra,7350960278,Maths and Science Classes by Chandra,Tutoring Center,Study Center,5.0,18,0.15,Low Priority
+862,India,Pune,Tushar Maths Science Home Tuitions,7020346820,Tushar Maths Science Home Tuitions,Private Tutor,Study Center,5.0,14,0.15,Low Priority
+864,India,Pune,Genius Tuition Classes,9209271551,Genius Tuition Classes,Learning Center,Training Institute,5.0,28,0.15,Low Priority
+865,India,Pune,Science Maths Tuition Classes by Ankita,8800594747,Science Maths Tuition Classes by Ankita,Tutoring Center,Study Center,0.0,0,0.15,Low Priority
+866,India,Pune,Anand Tuition Classes,9511803405,Anand Tuition Classes,Private Tutor,Study Center,5.0,30,0.15,Low Priority
+870,India,Pune,1-Way Spoken English Academy,8888688866,1-Way Spoken English Academy,Langugae School,Language School,4.0,1126,0.15,Low Priority
+872,India,Pune,Spoken English Teacher and IELTS Coach,6387433326,Spoken English Teacher and IELTS Coach,Langugae School,Language School,5.0,1,0.15,Low Priority
+874,India,Pune,Language classes - Hindi and English,9370310734,Language classes - Hindi and English,Private Tutor,Study Center,5.0,1,0.15,Low Priority
+876,India,Pune,Universal Academy,7768021777,Universal Academy,Langugae School,Language School,5.0,5,0.15,Low Priority
+877,India,Pune,D'SOUZA CLASSES,9763658326,D'SOUZA CLASSES,Langugae School,Language School,4.8,22,0.15,Low Priority
+879,USA,Houston,Itty Bitty Tots In Training,17139968687,Itty Bitty Tots In Training,Training Center,Training Institute,0.0,0,0.15,Low Priority
+880,USA,Houston,Happy Angels Learning Center,17137472182,Happy Angels Learning Center,Learning Center,Training Institute,5.0,1,0.15,Low Priority
+881,USA,Houston,Learning Academy,12814491532,Learning Academy,Learning Center,Training Institute,5.0,1,0.15,Low Priority
+882,USA,Houston,Quani Forex Trading Courses & Learning Center,17135658257,Quani Forex Trading Courses & Learning Center,Learning Center,Training Institute,5.0,1,0.15,Low Priority
+884,India,Pune,ENIGMA CLASSES (IB/IGCSE Math-Science),8766997942,ENIGMA CLASSES (IB/IGCSE Math-Science),Private Tutor,Study Center,4.9,51,0.15,Low Priority
+885,India,Pune,"Bardapurkar Madam's Vijayshree Classes for maths , stat and sanskrit",8459270657,"Bardapurkar Madam's Vijayshree Classes for maths , stat and sanskrit",Tutoring Center,Study Center,5.0,41,0.15,Low Priority
+889,India,Pune,Reich Academy for German and IELTS,9860223264,Reich Academy for German and IELTS,Language School,Language School,4.9,29,0.15,Low Priority
+890,India,Pune,"Skyworld Language and Training Solutions - English, IELTS, Personality, Consultation, Corporate Training",9890541154,"Skyworld Language and Training Solutions - English, IELTS, Personality, Consultation, Corporate Training",Language School,Language School,4.8,94,0.15,Low Priority
+909,USA,Houston,Academic Achievement,12818320432,Academic Achievement,Tutoring Center,Study Center,5.0,2,0.15,Low Priority
+910,USA,Houston,Tutorlonestar Tutoring and Test Prep,19173091872,Tutorlonestar Tutoring and Test Prep,Tutoring Center,Study Center,5.0,1,0.15,Low Priority
+911,USA,Houston,Learn Math Science,17133962518,Learn Math Science,Private Tutor,Study Center,0.0,0,0.15,Low Priority
+912,USA,Houston,Clases de Ingles USA,18327642892,Clases de Ingles USA,Language School,Language School,5.0,13,0.15,Low Priority
+913,USA,Houston,Club Major Acting School and Multimedia Productions,12819711842,Club Major Acting School and Multimedia Productions,Drama School,Drama School,5.0,2,0.15,Low Priority
+934,India,Pune,Deutsch Kurs - German Language Classes,8308965399,Deutsch Kurs - German Language Classes,Language School,Language School,4.9,22,0.15,Low Priority
+935,India,Pune,"GN Spoken English Classes for Students, Job Seekers & Working Professionals",8369636448,"GN Spoken English Classes for Students, Job Seekers & Working Professionals, Corporate communication training",Language School,Language School,4.9,325,0.15,Low Priority
+936,India,Pune,Inspiring English Academy & IELTS Institute,9975250537,Inspiring English Academy & IELTS Institute,Language School,Language School,5.0,83,0.15,Low Priority
+937,India,Pune,AP English Institutes,7709244325,AP English Institutes,Language School,Language School,4.9,12,0.15,Low Priority
+938,India,Pune,Star English Classes,9049404904,Star English Classes,Language School,Language School,4.7,10,0.15,Low Priority
+939,USA,Houston,Texas Workshop,18326191804,Texas Workshop,Drama School,Drama School,1.0,1,0.15,Low Priority
+940,USA,Houston,Hermes Languages LLC,13462910410,Hermes Languages LLC,Language School,Language School,5.0,9,0.15,Low Priority
+941,USA,Houston,Houston Spanish English Lessons,12815876985,Houston Spanish English Lessons,Language School,Language School,5.0,3,0.15,Low Priority
+942,USA,Houston,Fabian english coach,14695341239,Fabian english coach,Language School,Language School,0.0,0,0.15,Low Priority
+943,USA,Houston,Vega Christian Learning Center,17132815693,Vega Christian Learning Center,Language School,Language School,0.0,0,0.15,Low Priority
+944,India,Pune,Shilpa Spoken English Online and offline Classes,9011851093,Shilpa Spoken English Online and offline Classes,Language School,Language School,4.6,35,0.15,Low Priority
+945,India,Pune,Afflatus Spoken English Classes,9850174370,Afflatus Spoken English Classes,Language School,Language School,5.0,13,0.15,Low Priority
+946,India,Pune,Potentia Unleashed Learning and Development Solution,9371798529,Potentia Unleashed Learning and Development Solution,Language School,Language School,4.9,33,0.15,Low Priority
+947,India,Pune,"Savitri Dhurandhare language classes -English,Hindi, Marathi",9158768154,"Savitri Dhurandhare language classes -English,Hindi, Marathi",Language School,Language School,5.0,4,0.15,Low Priority
+948,India,Pune,Future Phonics,9967659591,Future Phonics,Language School,Language School,4.9,29,0.15,Low Priority
+949,India,Pune,Shine Angels English Medium School,9373664004,Shine Angels English Medium School,Language School,Language School,4.5,32,0.15,Low Priority
+950,India,Pune,Speak Trick - Institute for English Communication,7350875987,Speak Trick - Institute for English Communication,Language School,Language School,5.0,3,0.15,Low Priority
+951,India,Pune,Soul Coach Training | Soft Skill Trainer | Campus to Corporate Training Specialist,9325629027,Soul Coach Training | Soft Skill Trainer | Campus to Corporate Training Specialist,Training Center,Training Institute,4.4,151,0.15,Low Priority
+952,India,Pune,Skill development institute,8805070606,Skill development institute,Training Center,Training Institute,0.0,0,0.15,Low Priority
+953,India,Pune,STITCH INDIA Fashion Designing Classes,9103626667,STITCH INDIA Fashion Designing Classes,Fashion Designing School,Training Institute,0.0,0,0.15,Low Priority
+969,USA,Houston,Engage Services,18329464135,Engage Services,Language School,Language School,0.0,0,0.15,Low Priority
+970,USA,Houston,Echange Company Inc.,13462265950,Echange Company Inc.,Language School,Language School,5.0,6,0.15,Low Priority
+971,USA,Houston,Languages Central,18329988482,Languages Central,Language School,Language School,0.0,0,0.15,Low Priority
+972,USA,Houston,Genesis Professional Training Center,17137775611,Genesis Professional Training Center,Training Center,Training Institute,0.0,0,0.15,Low Priority
